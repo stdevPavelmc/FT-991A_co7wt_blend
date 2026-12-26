@@ -21,7 +21,7 @@
 <section class="intro">
   <div>
     <h2>FT-991A co7wt blend patcher</h2>
-    <p>Add Yaesu's two original firmware files, press one button, and download the patched ones. The files stay in your browser; nothing is uploaded.</p>
+    <p>Add Yaesu's original firmware ZIP, or the two files from it, press one button, and download the patched ones. The files stay in your browser; nothing is uploaded.</p>
     <p><a href="https://github.com/stdevpavelmc/FT-991A_co7wt_blend#readme">What the firmware changes</a><br><a href="https://github.com/stdevpavelmc/FT-991A_co7wt_blend/blob/main/PATCHER.md">Full instructions, flashing and the way back</a></p>
   </div>
   <img src="screen.png" width="640" height="480" alt="Display of the FT-991A with the patched firmware, in a simulator: scope over the full width, kHz and dB per line, supply voltage next to the clock">
@@ -45,10 +45,11 @@
 
 <section aria-labelledby="s3">
   <h2 id="s3">3. Add Yaesu's original files</h2>
-  <p>Get both from the FT-991A page on yaesu.com and unpack the ZIP files first. Names do not matter here: each file is recognised by its MD5 checksum.</p>
+  <p>Add the <strong>ZIP from Yaesu</strong> just as you downloaded it from the FT-991A page on yaesu.com; the two needed files are found inside. Or add the two files themselves.
+  Names do not matter: each file is recognised by its MD5 checksum.</p>
   <div id="drop">
     <button type="button" id="pick" disabled>Choose files</button>
-    <p>or drop both files here</p>
+    <p>or drop the ZIP or both files here</p>
     <input type="file" id="input" multiple hidden>
   </div>
   <div class="slots" aria-live="polite">
