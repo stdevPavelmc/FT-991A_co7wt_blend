@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>FT-991A co7wt blend patcher</title>
+<meta name="description" content="Patches Yaesu's original FT-991A MAIN V02-07 and TFT V02-00 firmware files in your browser. Experimental, at your own risk.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="danger">
+  <h1>Experimental firmware. You can lose your radio.</h1>
+  <p>Flashing modified firmware can leave your FT-991A <strong>dead and in need of repair</strong>. It may end your warranty. Nobody can promise a way back.
+  You do it <strong>entirely at your own risk and responsibility</strong>. The author, CO7WT, gives no warranty and accepts no liability for any damage.
+  This is a hobby project. It is not made, approved or supported by Yaesu.</p>
+</header>
+
+<main>
+<section class="intro">
+  <div>
+    <h2>FT-991A co7wt blend patcher</h2>
+    <p>Add Yaesu's two original firmware files, press one button, and download the patched ones. The files stay in your browser; nothing is uploaded.</p>
+    <p><a href="https://github.com/stdevpavelmc/FT-991A_co7wt_blend#readme">What the firmware changes</a><br><a href="https://github.com/stdevpavelmc/FT-991A_co7wt_blend/blob/main/PATCHER.md">Full instructions, flashing and the way back</a></p>
+  </div>
+  <img src="screen.png" width="640" height="480" alt="Display of the FT-991A with the patched firmware, in a simulator: scope over the full width, kHz and dB per line, supply voltage next to the clock">
+</section>
+
+<section aria-labelledby="s1">
+  <h2 id="s1">1. Read and confirm</h2>
+  <div id="agree">
+    <label><input type="checkbox" id="a1"><span>My radio is an <strong>FT-991A</strong>, not an FT-991. I checked the name on the radio itself.</span></label>
+    <label><input type="checkbox" id="a2"><span>It already runs Yaesu's <strong>MAIN V02-07 and TFT V02-00</strong>. I checked by holding A=B and A/B while switching it on.</span></label>
+    <label><input type="checkbox" id="a3"><span>I keep <strong>Yaesu's original files</strong> in a safe place, and I have read how to write them back.</span></label>
+    <label><input type="checkbox" id="a4"><span>This firmware <strong>lets the radio transmit outside the amateur bands</strong>. I transmit only where my licence allows it.</span></label>
+    <label><input type="checkbox" id="a5"><span>The firmware is experimental. If my radio is damaged, it is <strong>my own responsibility</strong> and nobody else's.</span></label>
+  </div>
+</section>
+
+<section aria-labelledby="s2">
+  <h2 id="s2">2. Choose the version</h2>
+  <div id="releases" role="radiogroup" aria-labelledby="s2"></div>
+</section>
+
+<section aria-labelledby="s3">
+  <h2 id="s3">3. Add Yaesu's original files</h2>
+  <p>Get both from the FT-991A page on yaesu.com and unpack the ZIP files first. Names do not matter here: each file is recognised by its MD5 checksum.</p>
+  <div id="drop">
+    <button type="button" id="pick" disabled>Choose files</button>
+    <p>or drop both files here</p>
+    <input type="file" id="input" multiple hidden>
+  </div>
+  <div class="slots" aria-live="polite">
+    <div class="slot" id="slot-main" data-state="empty"><h3>MAIN</h3><p class="state">Loading</p><p class="note"></p></div>
+    <div class="slot" id="slot-tft" data-state="empty"><h3>TFT (display)</h3><p class="state">Loading</p><p class="note"></p></div>
+  </div>
+  <ul id="messages" role="alert"></ul>
+</section>
+
+<section aria-labelledby="s4">
+  <h2 id="s4">4. Patch</h2>
+  <button type="button" id="patch" disabled>Patch both files</button>
+  <p id="todo" aria-live="polite"></p>
+  <p id="error" role="alert" hidden></p>
+  <noscript><p>This page needs JavaScript.</p></noscript>
+</section>
+
+<section id="result" tabindex="-1" aria-labelledby="s5" hidden>
+  <h2 id="s5">5. Download and flash</h2>
+  <p id="resulttext"></p>
+  <div id="downloads"></div>
+  <p>The <strong>X</strong> at the end of the names means experimental. MAIN and TFT belong together: use both, from the same version.</p>
+  <h3>Before you flash</h3>
+  <ol>
+    <li>Read <a href="https://github.com/stdevpavelmc/FT-991A_co7wt_blend/blob/main/PATCHER.md">the full instructions</a>, and Yaesu's own update manual.</li>
+    <li>Write down your menu settings and memories.</li>
+    <li>Use a stable 13.8 V supply and a USB cable without a hub. Never interrupt a write.</li>
+    <li>First write Yaesu's <em>original</em> files once. That proves your cable, driver and way back.</li>
+    <li>Then the TFT, and check the radio. Only then MAIN. Never both at once.</li>
+    <li>Compare the CHECK SUM that YFSW024 shows for MAIN with the one above. If it differs, stop.</li>
+    <li>Test into a dummy load at low power first.</li>
+  </ol>
+</section>
+
+<details>
+  <summary>What exactly is changed?</summary>
+  <p>The list of changed places is <a href="patches.json">patches.json</a>. It holds only new bytes, none of Yaesu's. The result is offered for download only if its MD5 is right.</p>
+  <ul id="zones"></ul>
+</details>
+</main>
+
+<footer>
+  <p>By Pavel, CO7WT. Not affiliated with Yaesu. Yaesu and FT-991A are names of their owner and are used here only to say which radio this is for.</p>
+</footer>
+<script src="patcher.js"></script>
+</body>
+</html>
