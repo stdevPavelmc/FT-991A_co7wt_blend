@@ -287,6 +287,16 @@ else document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  /* A new issue with the versions filled in. Nothing is sent until the user submits it on GitHub. */
+  function reportLink(r) {
+    const v = `MAIN v${r.main.version}, TFT v${r.tft.version}`, u = new URL($("report").href.split("?")[0]);
+    u.searchParams.set("title", `Feedback: ${v}`);
+    u.searchParams.set("body", [`**Version:** ${v}`, "", "**Result:** works / works with problems / does not work", "", "**What did you flash?** TFT only / MAIN and TFT", "",
+      "**Which programs and file names did you use to flash?**", "", "**What did you test, and what happened?**", "", "**If something failed:** at which step, and what did the program and the radio show?", "",
+      "_Please do not attach firmware files, neither Yaesu's nor patched ones._", ""].join("\n"));
+    return u.href;
+  }
+
   function run() {
     clearResult();
     const r = release();
@@ -304,6 +314,7 @@ else document.addEventListener("DOMContentLoaded", () => {
       }
       $("resulttext").textContent = r.tested ? "Both files are patched and their MD5 is correct." :
         "Both files are patched and their MD5 is correct. This version has not been tested on a radio yet: you would be one of the first.";
+      $("report").href = reportLink(r);
       $("result").hidden = false;
       $("result").focus();
       $("result").scrollIntoView({ block: "start" });
