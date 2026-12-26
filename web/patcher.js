@@ -143,7 +143,7 @@ const core = (() => {
         text: `This is already the patched ${part.toUpperCase()} v${r[part].version}, complete and correct. To patch, use Yaesu's original file.` };
     }
     if (!data.length) return bad("The file is empty. Download it again from Yaesu.");
-    if (head.startsWith("PK")) return bad("This is a ZIP file. Unpack it first, then choose the .SFL and the .bin file inside.");
+    if (head.startsWith("PK")) return bad("This ZIP file is damaged. Download it again from Yaesu.");
     if (head.startsWith("MZ")) return bad("This is a Windows program, not a firmware file. Choose the .SFL and the .bin file.");
     if (/\.dat$/i.test(name) || /^AH067_V01/i.test(name)) return bad("This looks like the DSP firmware. It is not changed by this patcher and not needed here.");
     if (head.includes("[PRODUCT NAME]")) {
@@ -156,13 +156,80 @@ const core = (() => {
     if (data.length === o.tft.size) return bad("This has the size of a TFT file, but it is another version, changed or damaged (wrong MD5). Only Yaesu's original V02-00 can be patched.");
     return bad("Unknown file (wrong MD5). Needed are Yaesu's AH067_V0207.SFL and TFT_AH067M_V02-00.bin.");
   }
-  return { md5, readSfl, packSfl, apply, patch, identify };
+  /* ---- ZIP: only the parts needed are read, so a big package is no problem ---- */
+  const isZip = b => b.length > 3 && b[0] === 0x50 && b[1] === 0x4b && (b[2] === 3 && b[3] === 4 || b[2] === 5 && b[3] === 6);
+  const part = async (blob, a, b) => new Uint8Array(await blob.slice(a, b).arrayBuffer());
+
+  /* Blob -> [{name, size, read()}] */
+  async function zipList(blob) {
+    const from = Math.max(0, blob.size - 65557), tail = await part(blob, from, blob.size), t = new DataView(tail.buffer);
+    let e = tail.length - 22;
+    while (e >= 0 && !(t.getUint32(e, true) === 0x06054b50 && e + 22 + t.getUint16(e + 20, true) <= tail.length)) e--;
+    if (e < 0) throw Error("the ZIP is incomplete");
+    const count = t.getUint16(e + 10, true), length = t.getUint32(e + 12, true), start = t.getUint32(e + 16, true);
+    if (count === 0xffff || start === 0xffffffff) throw Error("this kind of ZIP is not supported");
+    const extra = from + e - length - start;                                   /* data in front of the ZIP */
+    if (extra < 0) throw Error("the ZIP is incomplete");
+    const dir = await part(blob, start + extra, start + extra + length), d = new DataView(dir.buffer), list = [];
+    for (let i = 0, p = 0; i < count; i++) {
+      if (p + 46 > dir.length || d.getUint32(p, true) !== 0x02014b50) throw Error("the ZIP is damaged");
+      const flags = d.getUint16(p + 8, true), method = d.getUint16(p + 10, true), packed = d.getUint32(p + 20, true), size = d.getUint32(p + 24, true),
+        n = d.getUint16(p + 28, true), at = d.getUint32(p + 42, true) + extra, name = new TextDecoder().decode(dir.subarray(p + 46, p + 46 + n));
+      p += 46 + n + d.getUint16(p + 30, true) + d.getUint16(p + 32, true);
+      if (/[\\/]$/.test(name)) continue;
+      list.push({ name: name.split(/[\\/]/).pop(), size, async read() {
+        if (flags & 1) throw Error("it is protected with a password");
+        const h = await part(blob, at, at + 30), v = new DataView(h.buffer);
+        if (h.length < 30 || v.getUint32(0, true) !== 0x04034b50) throw Error("the ZIP is damaged");
+        const begin = at + 30 + v.getUint16(26, true) + v.getUint16(28, true), raw = blob.slice(begin, begin + packed);
+        let out;
+        if (method === 0) out = new Uint8Array(await raw.arrayBuffer());
+        else if (method === 8) {
+          if (typeof DecompressionStream === "undefined") throw Error("this browser cannot open ZIP files. Unpack it yourself, or update the browser");
+          try { out = new Uint8Array(await new Response(raw.stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer()); }
+          catch { throw Error("the ZIP is damaged"); }
+        } else throw Error("this kind of ZIP is not supported");
+        if (out.length !== size) throw Error("the ZIP is damaged");
+        return out;
+      } });
+    }
+    return list;
+  }
+
+  /* A file or a ZIP -> {found: [{part, data, text, md5, name}], problems: [text]}. In a ZIP, also in ZIPs inside it, the needed files are
+   * chosen by MD5, whatever their name or folder. Other files in it are only mentioned when nothing needed is there. */
+  async function open(db, name, blob, depth = 0) {
+    const found = [], problems = [], head = await part(blob, 0, 4);
+    if (!isZip(head)) {
+      if (blob.size > 20e6) return { found, problems: ["This file is far too big to be firmware of this radio."] };
+      const data = await part(blob, 0, blob.size), id = identify(db, name, data);
+      if (id.state === "ok") found.push({ part: id.part, data, text: id.text, md5: id.md5, name });
+      else problems.push(id.text);
+      return { found, problems };
+    }
+    if (depth > 3) return { found, problems: ["There are too many ZIPs inside each other. Unpack them yourself."] };
+    let list;
+    try { list = await zipList(blob); } catch (e) { return { found, problems: [`This ZIP cannot be opened: ${e.message}. Download it again, or unpack it yourself.`] }; }
+    const other = [];
+    for (const f of list) {
+      const zip = /\.zip$/i.test(f.name), wanted = /\.(sfl|bin)$/i.test(f.name) || Object.values(db.original).some(o => o.size === f.size);
+      if (!zip && (!wanted || f.size > 20e6) || f.size > 300e6) continue;
+      let r;
+      try { r = await open(db, f.name, new Blob([await f.read()]), depth + 1); }
+      catch (e) { r = { found: [], problems: [`Cannot be read: ${e.message}.`] }; }
+      for (const x of r.found) if (!found.some(y => y.part === x.part)) found.push(x);
+      other.push(...r.problems.map(t => `${f.name}: ${t}`));
+    }
+    if (!found.length) problems.push("Neither of the two needed files is in this ZIP." + (other.length ? " It has " + other.slice(0, 4).join(" ") : " Get the FT-991A firmware package from Yaesu."));
+    return { found, problems };
+  }
+  return { md5, readSfl, packSfl, apply, patch, identify, open };
 })();
 
 if (typeof module !== "undefined") module.exports = core;
 else document.addEventListener("DOMContentLoaded", () => {
   const $ = id => document.getElementById(id), PARTS = ["main", "tft"], NAMES = { main: "MAIN", tft: "TFT" };
-  let db = null, urls = [];
+  let db = null, urls = [], busy = false;
   const files = { main: null, tft: null };
 
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; };
@@ -180,7 +247,7 @@ else document.addEventListener("DOMContentLoaded", () => {
     if (open) missing.push(`tick ${open === boxes.length ? "all" : "the last"} ${open === 1 ? "box" : open + " boxes"} in step 1`);
     if (db && !release()) missing.push("choose a version in step 2");
     for (const p of PARTS) if (!files[p]) missing.push(`add ${db ? db.original[p].name : NAMES[p]}`);
-    $("patch").disabled = !db || missing.length > 0;
+    $("patch").disabled = busy || !db || missing.length > 0;
     $("todo").textContent = missing.length ? "Still to do: " + missing.join("; ") + "." : "Everything is ready.";
   }
   function show(part, state, title, note) {
@@ -195,20 +262,29 @@ else document.addEventListener("DOMContentLoaded", () => {
   }
 
   async function take(list) {
+    if (busy) return;
+    busy = true;
     clearResult();
     $("messages").replaceChildren();
+    $("pick").disabled = $("patch").disabled = true;
+    $("pick").textContent = "Reading";
+    try {
     for (const f of list) {
       const say = t => { const li = el("li"); li.append(el("strong", "", f.name + ": "), t); $("messages").append(li); };
-      if (f.size > 20e6) { say("This file is far too big to be firmware of this radio."); continue; }
-      let data;
-      try { data = new Uint8Array(await f.arrayBuffer()); } catch { say("The browser could not read this file. If it is a folder, open it and choose the files."); continue; }
-      const id = core.identify(db, f.name, data);
-      if (id.state === "ok") {
-        files[id.part] = data;
-        show(id.part, "ok", "Correct file", `${id.text}. MD5 ${id.md5} matches.`);
-      } else say(id.text);
+      let r;
+      try { r = await core.open(db, f.name, f); } catch { say("The browser could not read this file. If it is a folder, open it and choose the files."); continue; }
+      for (const x of r.found) {
+        files[x.part] = x.data;
+        show(x.part, "ok", "Correct file", `${x.text}${x.name === f.name ? "" : `, ${x.name} from ${f.name}`}. MD5 ${x.md5} matches.`);
+      }
+      r.problems.forEach(say);
     }
-    refresh();
+    } finally {
+      busy = false;
+      $("pick").disabled = false;
+      $("pick").textContent = "Choose files";
+      refresh();
+    }
   }
 
   function run() {

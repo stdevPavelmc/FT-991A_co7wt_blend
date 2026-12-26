@@ -12,7 +12,7 @@
 ## What you need
 - An **FT-991A**. Not an FT-991: never use these files on it.
 - The radio already running Yaesu's **MAIN V02-07** and **TFT V02-00**. To check: switch off, hold **A=B** and **A/B**, press POWER. Update with Yaesu's files first if it shows others.
-- Yaesu's two original update packages for these versions, from the FT-991A page on yaesu.com, unpacked. Yaesu's programs and update manuals come with them.
+- Yaesu's two original update packages for these versions, from the FT-991A page on yaesu.com. Yaesu's programs and update manuals come with them.
 - A stable 13.8 V supply, a USB cable directly to the computer, and Yaesu's USB driver.
 
 This repository contains none of Yaesu's firmware. Please do not ask for the files or for finished images.
@@ -21,7 +21,7 @@ This repository contains none of Yaesu's firmware. Please do not ask for the fil
 **Open <https://stdevpavelmc.github.io/FT-991A_co7wt_blend/>**
 1. Read and tick the five confirmations.
 2. Choose the version. *Confirmed on a radio* is the safer choice; *Not tested on a radio yet* has only run in a simulator.
-3. Add both files. The page recognises them by their MD5 and says what is wrong with any other file.
+3. Add Yaesu's ZIP as you downloaded it, or the two files from it. The page finds the right files in the ZIP by their MD5 and says what is wrong with anything else.
 4. Press **Patch both files**.
 5. Download both. An **X** at the end of the name means experimental: `AH067_V0207X.SFL` and `TFT_AH067M_V02-00X.bin`.
 

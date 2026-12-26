@@ -75,7 +75,7 @@ which still works. A single tap acts 0.35 s after release, because it could be t
 
 | Before | After |
 |---|---|
-| ![Stock, a tap does nothing](imgs/waterfall-before.png) | ![Three views, changed by a tap](imgs/views.gif) |
+| ![Stock, a tap does nothing](imgs/waterfall-before.png) | ![Three views, changed by a tap](imgs/views.gif)<br>*Click to play it* |
 
 ## 4. Double tap for full height
 
@@ -83,7 +83,7 @@ A double tap hides the four buttons and the scope fills the screen down to the b
 
 | Before | After |
 |---|---|
-| ![Stock, fixed height](imgs/waterfall-before.png) | ![Full height after a double tap](imgs/fullscreen.gif) |
+| ![Stock, fixed height](imgs/waterfall-before.png) | ![Full height after a double tap](imgs/fullscreen.gif)<br>*Click to play it* |
 
 ## 5. Waterfall level and colour
 
@@ -95,7 +95,7 @@ Both change the waterfall only, not the scope, and go back to normal at power-of
 
 | Before | After |
 |---|---|
-| ![Stock, fixed colours](imgs/waterfall-before.png) | ![Adjusting the waterfall](imgs/wf-adjust.gif) |
+| ![Stock, fixed colours](imgs/waterfall-before.png) | ![Adjusting the waterfall](imgs/wf-adjust.gif)<br>*Click to play it* |
 
 ## 6. Supply voltage
 
@@ -104,7 +104,7 @@ As exact as the voltage alignment of the radio; one step is about 0.07 V.
 
 | Before | After |
 |---|---|
-| ![Stock, only the clock](imgs/scope-before.png) | ![Voltage next to the clock, falling from 13.7 to 11.9](imgs/voltage.gif) |
+| ![Stock, only the clock](imgs/scope-before.png) | ![Voltage next to the clock, falling from 13.7 to 11.9](imgs/voltage.gif)<br>*Click to play it* |
 
 ## 7. SWR or ALC together with the chosen meter
 
@@ -116,7 +116,7 @@ On transmit the S scale is replaced by SWR or ALC and the bar splits in two: abo
 
 A tap on the meter changes between SWR and ALC. On receive the name of the new choice shows for half a second. After power-on it is always SWR.
 
-![Changing between SWR and ALC](imgs/meter-tap.gif)
+![Changing between SWR and ALC](imgs/meter-tap.gif)<br>*Click to play it*
 
 ## 8. Scope spans of 5, 10 and 20 kHz
 
@@ -126,7 +126,7 @@ Menu 116 SCP SPAN FREQ goes down to 5 kHz; stock stops at 50 kHz. By CAT: `EX116
 |---|---|
 | ![Menu 116 stops at 50 kHz](imgs/span-menu-before.png) | ![Menu 116 goes down to 5 kHz](imgs/span-menu-after.png) |
 
-![From 50 to 5 kHz](imgs/spans-after.gif)
+![From 50 to 5 kHz](imgs/spans-after.gif)<br>*Click to play it*
 
 A narrow span magnifies; it does not separate close signals better, because the scope filter of the radio sets that. Before going back to stock
 firmware, set 50 kHz or more, or reset the radio.
@@ -138,7 +138,7 @@ receiver is set correctly for the new mode.
 
 | Before | After |
 |---|---|
-| ![The dial jumps by 700 and 1400 Hz](imgs/dial-before.gif) | ![The dial stays at 14.200.00](imgs/dial-after.gif) |
+| ![The dial jumps by 700 and 1400 Hz](imgs/dial-before.gif)<br>*Click to play it* | ![The dial stays at 14.200.00](imgs/dial-after.gif)<br>*Click to play it* |
 
 It is menu 059 CW FREQ DISPLAY: the factory setting is now DIRECT FREQ. PITCH OFFSET gives the old behaviour. A stored setting is not changed by
 flashing, so without a reset set the menu once. A CW signal heard in USB has to be tuned in after changing to CW.
@@ -157,7 +157,7 @@ For an external tuner without its own control. Menu 141 TUNER SELECT has a new v
 - PTT, key, MOX or TUNE stops it at once. PTT must be released before the radio transmits again.
 - Mode and power are the same as before. It does not start outside the transmit ranges, and CAT cannot start it.
 
-![Enable, tune, stop](imgs/manual-tune.gif)
+![Enable, tune, stop](imgs/manual-tune.gif)<br>*Click to play it*
 
 ## 11. Extended transmit ranges
 
@@ -210,7 +210,7 @@ Since MAIN v1.2 and TFT v1.1, both needed. They fill the two empty buttons on th
 - The value is stored at once, as in the menu. Nothing happens while transmitting. Changing TUNER switches a tuner off that was on, as in the menu.
 - Like the other functions, each can be moved to F1-F4 with SWAP.
 
-![Taps and MULTI](imgs/buttons.gif)
+![Taps and MULTI](imgs/buttons.gif)<br>*Click to play it*
 
 ---
 
