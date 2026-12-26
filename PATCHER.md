@@ -61,6 +61,11 @@ MAIN and TFT belong together. Use both, from the same version.
 
 **If a program does not accept the file name:** reports say YFSW024 takes MAIN only as `AH067_V0207.SFL`. Make a copy of the patched file with that name **in a separate folder**, so you never mix it up with Yaesu's original.
 
+## Tell the author how it went
+Whether it worked or not, please [open an issue](https://github.com/stdevpavelmc/FT-991A_co7wt_blend/issues/new). After patching, the page has a button that opens one with your versions filled in.
+Say what you flashed, with which program, and what you tested. **Do not attach firmware files**, neither Yaesu's nor patched ones.
+[See what others reported](https://github.com/stdevpavelmc/FT-991A_co7wt_blend/issues?q=is%3Aissue).
+
 ## If something goes wrong
 - **Do not switch off while a write is running.** Read the message first and wait at least 5 minutes.
 - Then supply off, DC and USB off, and start that update again from the first step, **with Yaesu's original file**.
