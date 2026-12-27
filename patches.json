@@ -2770,8 +2770,8 @@
   },
   {
    "id": "main1.2-tft1.1",
-   "tested": false,
-   "text": "Everything in v1.0, plus SWR and power with every tuner (13) and the buttons TUNER and WF SPAN (14). Tested in a simulator only.",
+   "tested": true,
+   "text": "Everything in v1.0, plus SWR and power with every tuner (13) and the buttons TUNER and WF SPAN (14). Works on a real FT-991A (CO7WT).",
    "main": {
     "name": "AH067_V0207X.SFL",
     "size": 720984,
@@ -3853,6 +3853,3510 @@
       "length": 6,
       "what": "buttons TUNER and WF SPAN",
       "new": "206673705470"
+     }
+    ]
+   },
+   "tft": {
+    "name": "TFT_AH067M_V02-00X.bin",
+    "size": 2752528,
+    "md5": "1baea7a405eb125d53343c2e9faa66fe",
+    "sha256": "ea4a90f49417c0761fe7d6ac3ace899ad212423451e7ca5b9d2aa0ecf6675ca6",
+    "version": "1.1",
+    "zones": [
+     {
+      "at": "0x0034E5",
+      "length": 3,
+      "what": "scope points",
+      "new": "0a2774"
+     },
+     {
+      "at": "0x008BF5",
+      "length": 3,
+      "what": "meter and scope panel",
+      "new": "0a29d4"
+     },
+     {
+      "at": "0x008F05",
+      "length": 3,
+      "what": "version screen",
+      "new": "0a354c"
+     },
+     {
+      "at": "0x009C1D",
+      "length": 3,
+      "what": "clock and voltage",
+      "new": "0a2810"
+     },
+     {
+      "at": "0x009C21",
+      "length": 3,
+      "what": "MULTI function",
+      "new": "0a3a2c"
+     },
+     {
+      "at": "0x00AA15",
+      "length": 3,
+      "what": "menu buttons",
+      "new": "0a3898"
+     },
+     {
+      "at": "0x00AA21",
+      "length": 3,
+      "what": "menu buttons",
+      "new": "0a38cc"
+     },
+     {
+      "at": "0x00AD3D",
+      "length": 3,
+      "what": "soft keys",
+      "new": "0a3898"
+     },
+     {
+      "at": "0x00AD45",
+      "length": 3,
+      "what": "soft keys",
+      "new": "0a38cc"
+     },
+     {
+      "at": "0x01AAA5",
+      "length": 3,
+      "what": "link to MAIN, receive",
+      "new": "0a25d0"
+     },
+     {
+      "at": "0x01BBAD",
+      "length": 3,
+      "what": "link to MAIN, send",
+      "new": "0a25ac"
+     },
+     {
+      "at": "0x01D6CE",
+      "length": 10,
+      "what": "touch",
+      "new": "d301432b00090c0a20cc"
+     },
+     {
+      "at": "0x0A20CC",
+      "length": 12,
+      "what": "display code (replaces an unused picture)",
+      "new": "4f222f462f562f66d309430b"
+     },
+     {
+      "at": "0x0A20D9",
+      "length": 57,
+      "what": "display code (replaces an unused picture)",
+      "new": "09630366f665f664f64f2623388901000be0004cf07ff062631f226143d302432b00090c0a35b80c01d6d8d119d31a621232308d2ce2001122"
+     },
+     {
+      "at": "0x0A2113",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "011121e664112811271173"
+     },
+     {
+      "at": "0x0A211F",
+      "length": 228,
+      "what": "display code (replaces an unused picture)",
+      "new": "ff11261174117cd71311251169112e112d112b112a677231212016312120183121201731712012312120203121201e312120213121201b312120193121201d3121201c312100562132006b00090c374a88554930310c37feecd207e0003121601721188908d1056112322160173128020007cf32120029006b0c374a880c37feecd00a4f22404b2008890ed109e000d20961123321601731380300012b3136890330214056400000294f26006b0c0a21780c37feec0c374a88000001402f8645804f124711617338f19005354c8d017101e10141108f0363534f16000b68f6d009461133"
+     },
+     {
+      "at": "0x0A2204",
+      "length": 199,
+      "what": "display code (replaces an unused picture)",
+      "new": "626372018d01330ce20142108b0302000140afec352c6083439baff7421000093c0800002f8668532f9669632fa66a732fb6d10cd00c4f227ff46b12404be1002fa21f12650351f8679366831f11d107410b64b37f0c4f266bf66af669f6000b68f600090c31cea00c0373540c025a002f86000001402f9661534f1252f3635347803128000002806213d11c42806843374c346c438000000500388c344c4580d017351c6133312802f0fd80312ce2f9412dd21441802129710152f4665322288d023638d60d36"
+     },
+     {
+      "at": "0x0A22CC",
+      "length": 153,
+      "what": "display code (replaces an unused picture)",
+      "new": "d20c6973399c368c392c6243328872fe4201720160954210469b8bfb020001404110372c02f0fd808fe3332c4f1669f6000b68f63c08000000cccccd01ffffff61403241400141288443622c41184228221b31414002600c611c6118212b000b201b2f8645112f96677e2fa660632fb661532fc62fd64f024f128d017ff8615b25588d3cc8018d3a45118d01e22be22d2420e501dc1b68f3e3"
+     },
+     {
+      "at": "0x0A2366",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "7804eb"
+     },
+     {
+      "at": "0x0A236A",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "6983ea0a31cde0"
+     },
+     {
+      "at": "0x0A2372",
+      "length": 44,
+      "what": "display code (replaces an unused picture)",
+      "new": "66337301020a422142213b17320e60a36d2322284d8031d860137030488b8fed61236243325c613373ff6033"
+     },
+     {
+      "at": "0x0A239F",
+      "length": 39,
+      "what": "display code (replaces an unused picture)",
+      "new": "9c41108ffa428b6063305e27788d03365c0474606370027f084f164f066df66cf66bf66af669f6"
+     },
+     {
+      "at": "0x0A23C7",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f6afc9e5"
+     },
+     {
+      "at": "0x0A23CF",
+      "length": 44,
+      "what": "display code (replaces an unused picture)",
+      "new": "09666666672f86e0062f9669432fa66a532fb66b632fc666532fd664b32fe66d734f1246804f22de277ff0e0"
+     },
+     {
+      "at": "0x0A23FC",
+      "length": 23,
+      "what": "display code (replaces an unused picture)",
+      "new": "65d381f1e709760175ff4e0b74ffd3233a9c39a08d34e1"
+     },
+     {
+      "at": "0x0A2414",
+      "length": 31,
+      "what": "display code (replaces an unused picture)",
+      "new": "d6216594a002e7108d047101646434508ffa471068134808388c3818383cec"
+     },
+     {
+      "at": "0x0A2434",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "62d332cce1"
+     },
+     {
+      "at": "0x0A243A",
+      "length": 84,
+      "what": "display code (replaces an unused picture)",
+      "new": "1f2360c3028c671377fc602c407cc8018d0be0ff1f121f31e70155f3e60181f164b34e0b341c53f151f27101601388058fe860c37c0160c388078fdf62d3afc97b067f104f264f166ef66df66cf66bf66af669f6"
+     },
+     {
+      "at": "0x0A248F",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f6"
+     },
+     {
+      "at": "0x0A2493",
+      "length": 16,
+      "what": "display code (replaces an unused picture)",
+      "new": "090c0a21d80c0a3b5f0c0a3bd82f86e7"
+     },
+     {
+      "at": "0x0A24A4",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "2f96e6"
+     },
+     {
+      "at": "0x0A24A8",
+      "length": 82,
+      "what": "display code (replaces an unused picture)",
+      "new": "d11469432fa66a534f024f123515d0124f22080a48094801400b65836103e00a488062a33a808d093288e32e60136713093477017230607371020924e26b6013092470014f264f164f066af669f6000b68f6"
+     },
+     {
+      "at": "0x0A24FB",
+      "length": 91,
+      "what": "display code (replaces an unused picture)",
+      "new": "09cccccccd0c0a232e2f8668632f9669432fa66a532fb66b732fc678012fd62fe6ee014f22dd0e7ff4dc0e1f712f6267d366531fe265434c0be4031fe2e4031fb167d32f8266a34c0b65937f0c4f266ef66df66cf66bf66af669f6"
+     },
+     {
+      "at": "0x0A2557",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f6"
+     },
+     {
+      "at": "0x0A255B",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "09"
+     },
+     {
+      "at": "0x0A255D",
+      "length": 26,
+      "what": "display code (replaces an unused picture)",
+      "new": "ffffff0c018f08d2104f12512721188d0fe00a51294480341c01"
+     },
+     {
+      "at": "0x0A2578",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "012c34178b"
+     },
+     {
+      "at": "0x0A257E",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "6413e132341789"
+     },
+     {
+      "at": "0x0A2586",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "64131249"
+     },
+     {
+      "at": "0x0A258B",
+      "length": 12,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b4f165128e31e314c31378b"
+     },
+     {
+      "at": "0x0A2598",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "6133e3e2313789"
+     },
+     {
+      "at": "0x0A25A0",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "61331218aff1"
+     },
+     {
+      "at": "0x0A25A7",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "090c374a882f864f220802"
+     },
+     {
+      "at": "0x0A25B5",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "f0208b400e"
+     },
+     {
+      "at": "0x0A25BB",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "09d003404b480e"
+     },
+     {
+      "at": "0x0A25C3",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "094f26"
+     },
+     {
+      "at": "0x0A25C7",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f600090c"
+     },
+     {
+      "at": "0x0A25CE",
+      "length": 87,
+      "what": "display code (replaces an unused picture)",
+      "new": "47d82f8668432f9669632fa62fb62fc62fd64f22d15c7ffc410b2f52608388028d0c65f266936483d1587f044f266df66cf66bf66af669f6412b68f6d854318160212118890ad1523281601a61123128e21431268f02e1"
+     },
+     {
+      "at": "0x0A2626",
+      "length": 26,
+      "what": "display code (replaces an unused picture)",
+      "new": "38112021db4edc4a491589087f044f266df66cf66bf66af669f6"
+     },
+     {
+      "at": "0x0A2641",
+      "length": 20,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f63a8160212aa88f2a491161b021188f05e1"
+     },
+     {
+      "at": "0x0A2656",
+      "length": 117,
+      "what": "display code (replaces an unused picture)",
+      "new": "d244622222288d10629341158f0739a08d056d533dac60d0887a8d0f2aa8e402afbe669342108d077a0160a3015c601c88068df7881589f5afe7e1018d064911e4024c0b66a339a865d349116193e3088d017101e1014110308160218d0230378f3f6203d129880961123811201a8fb44915d328e1"
+     },
+     {
+      "at": "0x0A26CC",
+      "length": 45,
+      "what": "display code (replaces an unused picture)",
+      "new": "38112021e20867344210317c8ffb611c32814090622c32108fa44915338140896033c90f88018f9d4915d71ee2"
+     },
+     {
+      "at": "0x0A26FA",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "e10664746683362c3641"
+     },
+     {
+      "at": "0x0A2705",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "5041108ff87201d1143831"
+     },
+     {
+      "at": "0x0A2711",
+      "length": 59,
+      "what": "display code (replaces an unused picture)",
+      "new": "563281408a6112622c8618381120173181601c312c3811201c31816020710138112020af7c49157501720138212021625372f03221400f308c3021"
+     },
+     {
+      "at": "0x0A274D",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "88afad79ff"
+     },
+     {
+      "at": "0x0A2753",
+      "length": 50,
+      "what": "display code (replaces an unused picture)",
+      "new": "090c0a21040c01ac520c374a880c37feec0c31e0840c37d39c0c374b100c374b122f866853d1222f964f124f22410b694301"
+     },
+     {
+      "at": "0x0A2787",
+      "length": 32,
+      "what": "display code (replaces an unused picture)",
+      "new": "c838168d352888d11e8b285211d31d727f223942118d03e38072ff223b720105"
+     },
+     {
+      "at": "0x0A27A9",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "c96723605303"
+     },
+     {
+      "at": "0x0A27B1",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "914780e4"
+     },
+     {
+      "at": "0x0A27B6",
+      "length": 52,
+      "what": "display code (replaces an unused picture)",
+      "new": "6653373c371c53116053461043806013303c304c3001409174018ff4478b1121e27f53123327890252127201112252116083039c"
+     },
+     {
+      "at": "0x0A27ED",
+      "length": 9,
+      "what": "display code (replaces an unused picture)",
+      "new": "c94280312c318c3131"
+     },
+     {
+      "at": "0x0A27F7",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "914f264f1669f6"
+     },
+     {
+      "at": "0x0A27FF",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f6"
+     },
+     {
+      "at": "0x0A2803",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "090c0a21040c374a8880"
+     },
+     {
+      "at": "0x0A280F",
+      "length": 69,
+      "what": "display code (replaces an unused picture)",
+      "new": "7f2f862f962fa62fb62fc62fd62fe64f024f12d1624f22410b7ff8d161414bd161d0616812404b2008d1608b0d3101201d7f084f264f164f066ef66df66cf66bf66af669f6"
+     },
+     {
+      "at": "0x0A2855",
+      "length": 28,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f6331160203211601d23388d2922288d0767833211601b372802"
+     },
+     {
+      "at": "0x0A2872",
+      "length": 16,
+      "what": "display code (replaces an unused picture)",
+      "new": "01f337268b1f3211405122288b01a08c"
+     },
+     {
+      "at": "0x0A2883",
+      "length": 12,
+      "what": "display code (replaces an unused picture)",
+      "new": "0930114051600c3211601ce7"
+     },
+     {
+      "at": "0x0A2890",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "4380"
+     },
+     {
+      "at": "0x0A2894",
+      "length": 23,
+      "what": "display code (replaces an unused picture)",
+      "new": "0114317120203171201c42806033300c3181201b323c03"
+     },
+     {
+      "at": "0x0A28AC",
+      "length": 33,
+      "what": "display code (replaces an unused picture)",
+      "new": "03e74284323689773121201d3b11601de163da40d9403b178f11e707d13fe60105"
+     },
+     {
+      "at": "0x0A28CF",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "e53b1de1fb"
+     },
+     {
+      "at": "0x0A28D5",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "0a401c61b341"
+     },
+     {
+      "at": "0x0A28DC",
+      "length": 17,
+      "what": "display code (replaces an unused picture)",
+      "new": "311a301804ace1072f12490b644cd338e2"
+     },
+     {
+      "at": "0x0A28EE",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "e7"
+     },
+     {
+      "at": "0x0A28F0",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "05"
+     },
+     {
+      "at": "0x0A28F3",
+      "length": 66,
+      "what": "display code (replaces an unused picture)",
+      "new": "edee07dc363b3d2fe2e601edff010a4121412132b76813387e383de707010a412141213287312ee20a60231f2141806083301804ac490b644c60d3e70281f1e60204"
+     },
+     {
+      "at": "0x0A2937",
+      "length": 16,
+      "what": "display code (replaces an unused picture)",
+      "new": "f54c0be50652f161832fe2e707e60105"
+     },
+     {
+      "at": "0x0A2949",
+      "length": 24,
+      "what": "display code (replaces an unused picture)",
+      "new": "f86023418060b3301804ac490b644c60d3e70381f1e60204"
+     },
+     {
+      "at": "0x0A2962",
+      "length": 15,
+      "what": "display code (replaces an unused picture)",
+      "new": "01014c0be50360d3e70381f1e60204"
+     },
+     {
+      "at": "0x0A2972",
+      "length": 15,
+      "what": "display code (replaces an unused picture)",
+      "new": "01054c0be50360d3e70181f1e60404"
+     },
+     {
+      "at": "0x0A2982",
+      "length": 15,
+      "what": "display code (replaces an unused picture)",
+      "new": "01024c0be50660d3e70181f1e60204"
+     },
+     {
+      "at": "0x0A2992",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "01034c0be507af52"
+     },
+     {
+      "at": "0x0A299B",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "09"
+     },
+     {
+      "at": "0x0A299F",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "c8af73"
+     },
+     {
+      "at": "0x0A29A3",
+      "length": 114,
+      "what": "display code (replaces an unused picture)",
+      "new": "093131201daf8600090c0141920c0a21040c37feec0c0a21780c374a880c0a3bfc0c0a222851eb851f666666670c0a21d82f862f962fa62fb66b432fc62fd62fe64f024f12d1d44f227fbc410b1f5952f939b14002842f699c6120e206600c6a034a09871e4a09490901293a268f014909ea"
+     },
+     {
+      "at": "0x0A2A16",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "e3"
+     },
+     {
+      "at": "0x0A2A18",
+      "length": 25,
+      "what": "display code (replaces an unused picture)",
+      "new": "c8088f021f3bc90f1f0bddc752d4321089011d141d1350d3ec"
+     },
+     {
+      "at": "0x0A2A32",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "d1c4e704d8c4e4"
+     },
+     {
+      "at": "0x0A2A3A",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "1f0a06"
+     },
+     {
+      "at": "0x0A2A3E",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "014050d505"
+     },
+     {
+      "at": "0x0A2A45",
+      "length": 22,
+      "what": "display code (replaces an unused picture)",
+      "new": "c961121f0760c33d112013480b81f150f720088d0ae0"
+     },
+     {
+      "at": "0x0A2A5C",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "60c3e72781f106"
+     },
+     {
+      "at": "0x0A2A64",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "014005"
+     },
+     {
+      "at": "0x0A2A69",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "c9480be4"
+     },
+     {
+      "at": "0x0A2A6E",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "e0"
+     },
+     {
+      "at": "0x0A2A70",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "06"
+     },
+     {
+      "at": "0x0A2A72",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "014081f1e772e557480be4"
+     },
+     {
+      "at": "0x0A2A7E",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "e10539168b"
+     },
+     {
+      "at": "0x0A2A84",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "e9"
+     },
+     {
+      "at": "0x0A2A86",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "d1b16093d9b1e65ae50307"
+     },
+     {
+      "at": "0x0A2A92",
+      "length": 21,
+      "what": "display code (replaces an unused picture)",
+      "new": "013a041ce1262f12490b644cd1ad410b64b3d2ac01"
+     },
+     {
+      "at": "0x0A2AA8",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "2f8003f0f6"
+     },
+     {
+      "at": "0x0A2AAE",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "332c6725411023718ff8e0"
+     },
+     {
+      "at": "0x0A2ABA",
+      "length": 13,
+      "what": "display code (replaces an unused picture)",
+      "new": "0600014081f1e704e57c480be4"
+     },
+     {
+      "at": "0x0A2AC8",
+      "length": 12,
+      "what": "display code (replaces an unused picture)",
+      "new": "d0a4404b20088f026b03a1b3"
+     },
+     {
+      "at": "0x0A2AD5",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "0931d1601621188d06e1"
+     },
+     {
+      "at": "0x0A2AE0",
+      "length": 13,
+      "what": "display code (replaces an unused picture)",
+      "new": "30d14056c8108b01a1a1e1010c"
+     },
+     {
+      "at": "0x0A2AEF",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "8c30d14056c8408b01a19d"
+     },
+     {
+      "at": "0x0A2AFB",
+      "length": 16,
+      "what": "display code (replaces an unused picture)",
+      "new": "0931dcd69831114052611c4108316ce9"
+     },
+     {
+      "at": "0x0A2B0C",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "6b126093e71481f1e55406"
+     },
+     {
+      "at": "0x0A2B18",
+      "length": 13,
+      "what": "display code (replaces an unused picture)",
+      "new": "013a480be4036093e72681f106"
+     },
+     {
+      "at": "0x0A2B26",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "013a05"
+     },
+     {
+      "at": "0x0A2B2B",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "92480be403dd87ee2664c3e50307"
+     },
+     {
+      "at": "0x0A2B3A",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "013a06"
+     },
+     {
+      "at": "0x0A2B3F",
+      "length": 18,
+      "what": "display code (replaces an unused picture)",
+      "new": "924d0b2fe2dc87e1011f11e1052f12e56107"
+     },
+     {
+      "at": "0x0A2B53",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "a906"
+     },
+     {
+      "at": "0x0A2B56",
+      "length": 9,
+      "what": "display code (replaces an unused picture)",
+      "new": "01114c0be42ce10807"
+     },
+     {
+      "at": "0x0A2B61",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "af2f12e555e42c06"
+     },
+     {
+      "at": "0x0A2B6A",
+      "length": 9,
+      "what": "display code (replaces an unused picture)",
+      "new": "01114c0b1f91e10a07"
+     },
+     {
+      "at": "0x0A2B75",
+      "length": 20,
+      "what": "display code (replaces an unused picture)",
+      "new": "a82f12e629e5581f914c0be4036093e72681f106"
+     },
+     {
+      "at": "0x0A2B8A",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "013a05"
+     },
+     {
+      "at": "0x0A2B8F",
+      "length": 26,
+      "what": "display code (replaces an unused picture)",
+      "new": "92480be4034b158f2c50f761b371ff6713377c371c2fe2773106"
+     },
+     {
+      "at": "0x0A2BAA",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "009204"
+     },
+     {
+      "at": "0x0A2BAF",
+      "length": 48,
+      "what": "display code (replaces an unused picture)",
+      "new": "874d0be50369b3399c39bcdb637931e831d3696183311c6483e704313c6011e602e56381f14b0b780339808bf1d15ae0"
+     },
+     {
+      "at": "0x0A2BE0",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "81f1e72606"
+     },
+     {
+      "at": "0x0A2BE6",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "013a05"
+     },
+     {
+      "at": "0x0A2BEB",
+      "length": 22,
+      "what": "display code (replaces an unused picture)",
+      "new": "92410be40350f7e16b20088f021f15e2471f2550fa02"
+     },
+     {
+      "at": "0x0A2C03",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "855bf5e8"
+     },
+     {
+      "at": "0x0A2C08",
+      "length": 67,
+      "what": "display code (replaces an unused picture)",
+      "new": "880201392008321c1f1d3b181f281fb68d1259f6880258f68d0ee90050f768b320088f0278ffa14c6983d24e61b3311c3125090a4909389850f720088f0d299857f605"
+     },
+     {
+      "at": "0x0A2C4D",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "8452fde4"
+     },
+     {
+      "at": "0x0A2C52",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "d13d06"
+     },
+     {
+      "at": "0x0A2C56",
+      "length": 37,
+      "what": "display code (replaces an unused picture)",
+      "new": "014081f17701410b352c29988d022888a132eb208901a15b50fbdb35e0ff81f1e60157f604"
+     },
+     {
+      "at": "0x0A2C7D",
+      "length": 13,
+      "what": "display code (replaces an unused picture)",
+      "new": "a04b0b55f850fa88028d0b2998"
+     },
+     {
+      "at": "0x0A2C8B",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "f09cd3e70181f106"
+     },
+     {
+      "at": "0x0A2C94",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "014005"
+     },
+     {
+      "at": "0x0A2C99",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "854b0be4"
+     },
+     {
+      "at": "0x0A2C9E",
+      "length": 15,
+      "what": "display code (replaces an unused picture)",
+      "new": "29988d022888a15f57f88d7550fb02"
+     },
+     {
+      "at": "0x0A2CAF",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "85d12fe7"
+     },
+     {
+      "at": "0x0A2CB4",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "53f5ea9d4008d62e091eed"
+     },
+     {
+      "at": "0x0A2CC0",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "d51f323cde2c3288dc2c04"
+     },
+     {
+      "at": "0x0A2CCD",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "ff03"
+     },
+     {
+      "at": "0x0A2CD0",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "01"
+     },
+     {
+      "at": "0x0A2CD2",
+      "length": 17,
+      "what": "display code (replaces an unused picture)",
+      "new": "515850594108317c418031a360138f0ae1"
+     },
+     {
+      "at": "0x0A2CE4",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "30edebfb3d07e0"
+     },
+     {
+      "at": "0x0A2CEC",
+      "length": 9,
+      "what": "display code (replaces an unused picture)",
+      "new": "010a41bc310e31478b"
+     },
+     {
+      "at": "0x0A2CF6",
+      "length": 23,
+      "what": "display code (replaces an unused picture)",
+      "new": "6143e01d4180ebf931c5010a41bd211860138f0170ffe0"
+     },
+     {
+      "at": "0x0A2D0E",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "600b701c300c"
+     },
+     {
+      "at": "0x0A2D15",
+      "length": 27,
+      "what": "display code (replaces an unused picture)",
+      "new": "9d431077018fda469bd30851311f1b513238178f01618351324111"
+     },
+     {
+      "at": "0x0A2D32",
+      "length": 41,
+      "what": "display code (replaces an unused picture)",
+      "new": "02806313db0fa02242800c0a21040c374a880c37feec0c0a21d80c0a3bf40c0a22280c014ebe3c08e1"
+     },
+     {
+      "at": "0x0A2D5C",
+      "length": 15,
+      "what": "display code (replaces an unused picture)",
+      "new": "0c0a21a00c37d3c00c0a22743c099a"
+     },
+     {
+      "at": "0x0A2D6C",
+      "length": 23,
+      "what": "display code (replaces an unused picture)",
+      "new": "cccccccd0c0a3c580c37488851eb851f80808081dcb5e7"
+     },
+     {
+      "at": "0x0A2D84",
+      "length": 43,
+      "what": "display code (replaces an unused picture)",
+      "new": "ddb5ea808d017301e30143108901a17f51fb51f971016a10311140016aac611c6aa82a1b60a388328f02e9"
+     },
+     {
+      "at": "0x0A2DB0",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "a19c"
+     },
+     {
+      "at": "0x0A2DB3",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "0988648b01a198e90101"
+     },
+     {
+      "at": "0x0A2DBF",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "c83a108b01a2b1e90201"
+     },
+     {
+      "at": "0x0A2DCA",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "01f43a108b01a2ade90301"
+     },
+     {
+      "at": "0x0A2DD6",
+      "length": 44,
+      "what": "display code (replaces an unused picture)",
+      "new": "03e83a108f022aa8a2a8e9048922d09e65a3450859f535ac64f3dc9c400b743d797d6b03e12d67937b013f11"
+     },
+     {
+      "at": "0x0A2E03",
+      "length": 20,
+      "what": "display code (replaces an unused picture)",
+      "new": "3c65b3e60264f34c0b743ce0fa66b34680e12b04"
+     },
+     {
+      "at": "0x0A2E18",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "013f3f11"
+     },
+     {
+      "at": "0x0A2E1D",
+      "length": 18,
+      "what": "display code (replaces an unused picture)",
+      "new": "3c6793364c65b364f34c0b743ca17750fa0c"
+     },
+     {
+      "at": "0x0A2E31",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "88ae5d"
+     },
+     {
+      "at": "0x0A2E35",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "09d18cae68e9"
+     },
+     {
+      "at": "0x0A2E3C",
+      "length": 19,
+      "what": "display code (replaces an unused picture)",
+      "new": "31d160182118890cd189611232d16018312802"
+     },
+     {
+      "at": "0x0A2E50",
+      "length": 25,
+      "what": "display code (replaces an unused picture)",
+      "new": "01f331268903d086404b20088b01aec850f760b3e72681f106"
+     },
+     {
+      "at": "0x0A2E6A",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "013a05"
+     },
+     {
+      "at": "0x0A2E6F",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "92480be40331d160162118892204"
+     },
+     {
+      "at": "0x0A2E7F",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "88e12607"
+     },
+     {
+      "at": "0x0A2E84",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "013a2f1206"
+     },
+     {
+      "at": "0x0A2E8B",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "92490be503e70a03"
+     },
+     {
+      "at": "0x0A2E94",
+      "length": 34,
+      "what": "display code (replaces an unused picture)",
+      "new": "d20902e05bee6133311c312ce220d5744210d674351c6551361c710226518bf64710"
+     },
+     {
+      "at": "0x0A2EB8",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "01408fec330cae8d"
+     },
+     {
+      "at": "0x0A2EC1",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "0904"
+     },
+     {
+      "at": "0x0A2EC5",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "8cafdce126aeb849210df09cd30c"
+     },
+     {
+      "at": "0x0A2ED4",
+      "length": 38,
+      "what": "display code (replaces an unused picture)",
+      "new": "0140d16960d364b355f881f1e6016793410b7b203bc08ff428888f01ed01ed04de61eb016c93"
+     },
+     {
+      "at": "0x0A2EFB",
+      "length": 32,
+      "what": "display code (replaces an unused picture)",
+      "new": "f09cd33bd08f2251f829988b01aeaf288828888d1955f8e0ffd159e70181f1e4"
+     },
+     {
+      "at": "0x0A2F1C",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "06"
+     },
+     {
+      "at": "0x0A2F1E",
+      "length": 9,
+      "what": "display code (replaces an unused picture)",
+      "new": "0140410b359c50fb05"
+     },
+     {
+      "at": "0x0A2F29",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "85d155e4"
+     },
+     {
+      "at": "0x0A2F2E",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "53f56783300c06"
+     },
+     {
+      "at": "0x0A2F36",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "0140"
+     },
+     {
+      "at": "0x0A2F39",
+      "length": 13,
+      "what": "display code (replaces an unused picture)",
+      "new": "1dd150353c81f1410b3588ae94"
+     },
+     {
+      "at": "0x0A2F47",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "0965c3452181f145211f04e70106"
+     },
+     {
+      "at": "0x0A2F56",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "0140351c4e0be4"
+     },
+     {
+      "at": "0x0A2F5E",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "7b0150f4afcc3c9cd13d"
+     },
+     {
+      "at": "0x0A2F6B",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "c902"
+     },
+     {
+      "at": "0x0A2F6F",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "91dd446593511175ff06"
+     },
+     {
+      "at": "0x0A2F7B",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "a00e"
+     },
+     {
+      "at": "0x0A2F7E",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "0140418060a34008321cd13f1f2c"
+     },
+     {
+      "at": "0x0A2F8D",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "1e1f0e"
+     },
+     {
+      "at": "0x0A2F92",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "02804780d130e3f952fc3615d12f"
+     },
+     {
+      "at": "0x0A2FA1",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "0a4019302c"
+     },
+     {
+      "at": "0x0A2FA7",
+      "length": 24,
+      "what": "display code (replaces an unused picture)",
+      "new": "1ce13b600c201e011a31d5010a413d211864138f0174ffe4"
+     },
+     {
+      "at": "0x0A2FC0",
+      "length": 17,
+      "what": "display code (replaces an unused picture)",
+      "new": "6193e3f9418031d5020a423d22286123e2"
+     },
+     {
+      "at": "0x0A2FD2",
+      "length": 18,
+      "what": "display code (replaces an unused picture)",
+      "new": "8d0471ff35178f0162536213615331286213"
+     },
+     {
+      "at": "0x0A2FE6",
+      "length": 21,
+      "what": "display code (replaces an unused picture)",
+      "new": "02804280d3286a4b31977a3a327c323c63933318eb"
+     },
+     {
+      "at": "0x0A2FFC",
+      "length": 25,
+      "what": "display code (replaces an unused picture)",
+      "new": "ec3a8d047301d12339108f024310e30143108f0861b34e1002"
+     },
+     {
+      "at": "0x0A3017",
+      "length": 35,
+      "what": "display code (replaces an unused picture)",
+      "new": "c877028fbc362cae4328886093419431ac31c78f01e03b61c34180601351fe304c300c"
+     },
+     {
+      "at": "0x0A303B",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "1d610d"
+     },
+     {
+      "at": "0x0A3040",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "f81f31"
+     },
+     {
+      "at": "0x0A3044",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "8b0101"
+     },
+     {
+      "at": "0x0A3048",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "ffff22117b3b01"
+     },
+     {
+      "at": "0x0A3050",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "0280afdb321c"
+     },
+     {
+      "at": "0x0A3057",
+      "length": 55,
+      "what": "display code (replaces an unused picture)",
+      "new": "09cccccccd0c374a880c0a24a00c0a23d40c37d3c00c37feec0c0a21783c09a4123c08f9b60c0a21d80c0a3c48808080810c0a3c783c08"
+     },
+     {
+      "at": "0x0A3090",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "80"
+     },
+     {
+      "at": "0x0A3094",
+      "length": 16,
+      "what": "display code (replaces an unused picture)",
+      "new": "d6b2317c21694111890271ff21ab7101"
+     },
+     {
+      "at": "0x0A30A7",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "c9d5ae418004"
+     },
+     {
+      "at": "0x0A30AF",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "91352c06"
+     },
+     {
+      "at": "0x0A30B4",
+      "length": 31,
+      "what": "display code (replaces an unused picture)",
+      "new": "0140314c740f34c5090a4919391c609309dc699c399c609309bd6e9d2ee889"
+     },
+     {
+      "at": "0x0A30D4",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "25914610"
+     },
+     {
+      "at": "0x0A30DB",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "c875028fec340c01"
+     },
+     {
+      "at": "0x0A30E4",
+      "length": 27,
+      "what": "display code (replaces an unused picture)",
+      "new": "02807701ae51321cd19e60935cf5300cdb9ded0a041de71d7c7b05"
+     },
+     {
+      "at": "0x0A3100",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "0123644d66c34b0b2fd204"
+     },
+     {
+      "at": "0x0A310D",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "932fd2e71d66c3e5"
+     },
+     {
+      "at": "0x0A3116",
+      "length": 35,
+      "what": "display code (replaces an unused picture)",
+      "new": "4b0b349c50fa88028d282aa8d09369f3793c65a3400b64932aa88d066503d18fe60207"
+     },
+     {
+      "at": "0x0A313B",
+      "length": 16,
+      "what": "display code (replaces an unused picture)",
+      "new": "88410b649328888f162aa8d08ce764e6"
+     },
+     {
+      "at": "0x0A314C",
+      "length": 21,
+      "what": "display code (replaces an unused picture)",
+      "new": "6493400be514e142650309147501e0fa6653468001"
+     },
+     {
+      "at": "0x0A3162",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "013f07"
+     },
+     {
+      "at": "0x0A3167",
+      "length": 15,
+      "what": "display code (replaces an unused picture)",
+      "new": "88361cd182410b64932aa88b01a145"
+     },
+     {
+      "at": "0x0A3177",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "09d88001"
+     },
+     {
+      "at": "0x0A317C",
+      "length": 78,
+      "what": "display code (replaces an unused picture)",
+      "new": "03e854f92a1e480b740354f96c030e1a0b1a480b740754f96a03480b740b071a4e01620332e86d03372c3c22012937c203293a22082937a207292138691328798d022939a0b9e4ff41158b01a0b7"
+     },
+     {
+      "at": "0x0A31CB",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "09e4ff01"
+     },
+     {
+      "at": "0x0A31D1",
+      "length": 21,
+      "what": "display code (replaces an unused picture)",
+      "new": "9b28888f0a3a228b01a0b26043601388ff8901a0b3"
+     },
+     {
+      "at": "0x0A31E7",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "0901"
+     },
+     {
+      "at": "0x0A31EB",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "9256fd604388ff02"
+     },
+     {
+      "at": "0x0A31F5",
+      "length": 18,
+      "what": "display code (replaces an unused picture)",
+      "new": "918d0c326ce3071f142f326623d35ae70c05"
+     },
+     {
+      "at": "0x0A3208",
+      "length": 39,
+      "what": "display code (replaces an unused picture)",
+      "new": "0132430b1f2352f351f4601388ff8d0929986413d153e30766232f32e70c410be50229988d0ee3"
+     },
+     {
+      "at": "0x0A3230",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "3cec"
+     },
+     {
+      "at": "0x0A3234",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "01403cd801"
+     },
+     {
+      "at": "0x0A323A",
+      "length": 23,
+      "what": "display code (replaces an unused picture)",
+      "new": "013f4c8060b363c3438433178f022888631328888d0ee7"
+     },
+     {
+      "at": "0x0A3252",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "3aec"
+     },
+     {
+      "at": "0x0A3256",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "01403ad801"
+     },
+     {
+      "at": "0x0A325C",
+      "length": 20,
+      "what": "display code (replaces an unused picture)",
+      "new": "013f4a8060b367a3478437178f0252f8671352f8"
+     },
+     {
+      "at": "0x0A3272",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "0140d13be5"
+     },
+     {
+      "at": "0x0A3278",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "db41ec06428056f6ed030e"
+     },
+     {
+      "at": "0x0A3284",
+      "length": 79,
+      "what": "display code (replaces an unused picture)",
+      "new": "07e0323c322c321c617331386013300c1f0528888d11299835b560c3040a440944806053304830d78f036053883a8f04299850f5945102452998890a6a537a033ab560c3040a440944803a483ad789"
+     },
+     {
+      "at": "0x0A32D4",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "22e1461004"
+     },
+     {
+      "at": "0x0A32DA",
+      "length": 51,
+      "what": "display code (replaces an unused picture)",
+      "new": "028075018fda324c29986a3365737afc8f0275fca087288828888d5b33778f44211861333178e20831278d6833778f666213e5"
+     },
+     {
+      "at": "0x0A330E",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "42"
+     },
+     {
+      "at": "0x0A3310",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "6a33351e452171ff621342"
+     },
+     {
+      "at": "0x0A331C",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "e2"
+     },
+     {
+      "at": "0x0A331E",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "312e357c412175f8a0323a18aedf"
+     },
+     {
+      "at": "0x0A332D",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "09aedd"
+     },
+     {
+      "at": "0x0A3331",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "09aedb"
+     },
+     {
+      "at": "0x0A3335",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "09af4ce1ff04"
+     },
+     {
+      "at": "0x0A333D",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "9aaffa"
+     },
+     {
+      "at": "0x0A3341",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "0988ff8b0704"
+     },
+     {
+      "at": "0x0A3349",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "a9af5056fd0100"
+     },
+     {
+      "at": "0x0A3351",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "9eaf4c56fd04"
+     },
+     {
+      "at": "0x0A3359",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "9daf4856fdf8"
+     },
+     {
+      "at": "0x0A3360",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "80"
+     },
+     {
+      "at": "0x0A3363",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "7f3c08"
+     },
+     {
+      "at": "0x0A3368",
+      "length": 39,
+      "what": "display code (replaces an unused picture)",
+      "new": "0c0a3bea0c0a22280c0a24a00c0a23d40c0a232e0c0a230caaaaaaab8fbde2086a337af8657301"
+     },
+     {
+      "at": "0x0A3390",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "013735178b"
+     },
+     {
+      "at": "0x0A3396",
+      "length": 15,
+      "what": "display code (replaces an unused picture)",
+      "new": "6513e10745152f12e7098d01e67de5"
+     },
+     {
+      "at": "0x0A33A6",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "d15f04"
+     },
+     {
+      "at": "0x0A33AB",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "a8414b2998892701"
+     },
+     {
+      "at": "0x0A33B4",
+      "length": 23,
+      "what": "display code (replaces an unused picture)",
+      "new": "01373a178f0165a36513e10745152f12e7098d01e67de5"
+     },
+     {
+      "at": "0x0A33CC",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "d15504"
+     },
+     {
+      "at": "0x0A33D1",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "99414ba015"
+     },
+     {
+      "at": "0x0A33D7",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "09e20831278dd7621342"
+     },
+     {
+      "at": "0x0A33E2",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "e2"
+     },
+     {
+      "at": "0x0A33E4",
+      "length": 13,
+      "what": "display code (replaces an unused picture)",
+      "new": "6573321e422171ff332c621342"
+     },
+     {
+      "at": "0x0A33F2",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "6a33e2"
+     },
+     {
+      "at": "0x0A33F6",
+      "length": 29,
+      "what": "display code (replaces an unused picture)",
+      "new": "312e41217af8afc735188bc5da4951a621188d6650f720088b63e9270c"
+     },
+     {
+      "at": "0x0A3414",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "0204e8"
+     },
+     {
+      "at": "0x0A3418",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b"
+     },
+     {
+      "at": "0x0A341B",
+      "length": 22,
+      "what": "display code (replaces an unused picture)",
+      "new": "d1e1016593381775dc8d0664c351a738108f03e11c04"
+     },
+     {
+      "at": "0x0A3433",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "e8e11c06"
+     },
+     {
+      "at": "0x0A3439",
+      "length": 20,
+      "what": "display code (replaces an unused picture)",
+      "new": "d12f12d139dd3b410be747e10138178d55eeffee"
+     },
+     {
+      "at": "0x0A344E",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "05"
+     },
+     {
+      "at": "0x0A3451",
+      "length": 44,
+      "what": "display code (replaces an unused picture)",
+      "new": "e060e3e70b81f1e64364934d0b74dedd33619371e9d533d733e6021fe2e4031fb14d0b2f122888d5308d01e1"
+     },
+     {
+      "at": "0x0A347E",
+      "length": 35,
+      "what": "display code (replaces an unused picture)",
+      "new": "d530d72d1f12619371fe1fb12f12e6034d0be4032888892c55a9e6012888268a8d01e7"
+     },
+     {
+      "at": "0x0A34A2",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "e725d02764f3400b743ce1"
+     },
+     {
+      "at": "0x0A34AE",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "62031f12420801"
+     },
+     {
+      "at": "0x0A34B7",
+      "length": 53,
+      "what": "display code (replaces an unused picture)",
+      "new": "de1f11619331282f1265f3d11b753cd720e403410b66037801608388048fa279517f444f264f164f066ef66df66cf66bf66af669f6"
+     },
+     {
+      "at": "0x0A34ED",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f655a8afd2e60105"
+     },
+     {
+      "at": "0x0A34F9",
+      "length": 28,
+      "what": "display code (replaces an unused picture)",
+      "new": "dd60e3e70381f1e60f64934d0b74f8608388038fdf60e3e70f81f105"
+     },
+     {
+      "at": "0x0A3517",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "d704"
+     },
+     {
+      "at": "0x0A351A",
+      "length": 30,
+      "what": "display code (replaces an unused picture)",
+      "new": "01184d0be603afd678010c0a22280c374a880c0a21d80c018f080c0a3ac4"
+     },
+     {
+      "at": "0x0A3539",
+      "length": 15,
+      "what": "display code (replaces an unused picture)",
+      "new": "ffffff0c0a3ac00c0a3abc0c0a232e"
+     },
+     {
+      "at": "0x0A3549",
+      "length": 64,
+      "what": "display code (replaces an unused picture)",
+      "new": "6666ff4f22e2007f9ce1ffe64fe364674460f3657c0274605388548f0936238b07604088468b04844188548b016123710643108fec720141118f0f60f3d60ae2"
+     },
+     {
+      "at": "0x0A358A",
+      "length": 36,
+      "what": "display code (replaces an unused picture)",
+      "new": "310ce709e30e32778d03e0206023056c605c418b43108ff67201d103410b64f37f644f26"
+     },
+     {
+      "at": "0x0A35AF",
+      "length": 72,
+      "what": "display code (replaces an unused picture)",
+      "new": "6b0c0a3b540c0132cc2f862f962fa66a632fb66b432fc66c532fd62fe64f024f12d8a6d1a74f227ffc6982414b6d82d8a5dea562d33181601932184e0b2f22200862f28f02e15a01"
+     },
+     {
+      "at": "0x0A35F8",
+      "length": 33,
+      "what": "display code (replaces an unused picture)",
+      "new": "01f432128f06e608d09ed59f38d12019400be4023d81601e2dd88d2f2aa88f4ce1"
+     },
+     {
+      "at": "0x0A361A",
+      "length": 40,
+      "what": "display code (replaces an unused picture)",
+      "new": "3181601fe20171013811201f3127890ded0160d37f044f264f164f066ef66df66cf66bf66af669f6"
+     },
+     {
+      "at": "0x0A3643",
+      "length": 36,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f6d18f38a1201e611221188feced013181601621180129381120164e4b20088f02e1"
+     },
+     {
+      "at": "0x0A3668",
+      "length": 39,
+      "what": "display code (replaces an unused picture)",
+      "new": "6193861838112018afdced01de8361e28d1f21188b1dd082404b20088d19629331816013321801"
+     },
+     {
+      "at": "0x0A3690",
+      "length": 57,
+      "what": "display code (replaces an unused picture)",
+      "new": "03e732168911518a21188b0e528c42118d0be22a63c373ac33268d06e2013821201e3811201fafb9ed0161e221188f08639332816013332802"
+     },
+     {
+      "at": "0x0A36CA",
+      "length": 9,
+      "what": "display code (replaces an unused picture)",
+      "new": "03e833268f072aa8e1"
+     },
+     {
+      "at": "0x0A36D4",
+      "length": 79,
+      "what": "display code (replaces an unused picture)",
+      "new": "181e181ae1ff181cafa760d38973508c40118f14181de10130178f9c619332816011312841118f9688038f01e4ffe401d161410b797838912011af8ded01518a21188918518b21188b85528f392802"
+     },
+     {
+      "at": "0x0A3724",
+      "length": 47,
+      "what": "display code (replaces an unused picture)",
+      "new": "025739268bf15385e201182b23388d04181e18151826af77ed015186211801291816af71ed0152862228892a528503"
+     },
+     {
+      "at": "0x0A3755",
+      "length": 30,
+      "what": "display code (replaces an unused picture)",
+      "new": "cd3c378f2522288f23e2b13b238d04e3fb181c1817af5fed01d24831b7e1"
+     },
+     {
+      "at": "0x0A3774",
+      "length": 13,
+      "what": "display code (replaces an unused picture)",
+      "new": "3b2d020a423c312ee20331278b"
+     },
+     {
+      "at": "0x0A3782",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "612302"
+     },
+     {
+      "at": "0x0A3787",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "9f3b278fed181c01"
+     },
+     {
+      "at": "0x0A3791",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "ef3b178f01e4ffe401d13c414b01"
+     },
+     {
+      "at": "0x0A37A0",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "01f4afb2391c01"
+     },
+     {
+      "at": "0x0A37A9",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "803c178b96518502"
+     },
+     {
+      "at": "0x0A37B3",
+      "length": 16,
+      "what": "display code (replaces an unused picture)",
+      "new": "cc3c278f012118898fe101189f181ae1"
+     },
+     {
+      "at": "0x0A37C4",
+      "length": 35,
+      "what": "display code (replaces an unused picture)",
+      "new": "181baf31ed01518a21188b02528c42118b31528de301720132378ff2182d21188d0ce2"
+     },
+     {
+      "at": "0x0A37E8",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "518b21188f07e1"
+     },
+     {
+      "at": "0x0A37F0",
+      "length": 13,
+      "what": "display code (replaces an unused picture)",
+      "new": "328160126193312841110129e2"
+     },
+     {
+      "at": "0x0A37FE",
+      "length": 17,
+      "what": "display code (replaces an unused picture)",
+      "new": "2118e3ff182a8d09183c51852118890701"
+     },
+     {
+      "at": "0x0A3810",
+      "length": 27,
+      "what": "display code (replaces an unused picture)",
+      "new": "015e391c182538912012af0860d3528e22288904181ee1011815af"
+     },
+     {
+      "at": "0x0A382C",
+      "length": 27,
+      "what": "display code (replaces an unused picture)",
+      "new": "60d3e10138912010181eaefa60d3518e211889fa31816010391801"
+     },
+     {
+      "at": "0x0A3848",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "015e39168ff3e3"
+     },
+     {
+      "at": "0x0A3850",
+      "length": 98,
+      "what": "display code (replaces an unused picture)",
+      "new": "5183d21018ae7101312d3a17020a323e6323333c323c3128aee018130c37feec0c0a21040c374a880c0a21a00c0a25ac0c0a3b4c0c37fed40c0a21780c0a25646666666755555556e101625372c432168f034f12d007402b4f16e00cd10645802448"
+     },
+     {
+      "at": "0x0A38B3",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "39351ce102251201"
+     },
+     {
+      "at": "0x0A38BC",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "01224f16"
+     },
+     {
+      "at": "0x0A38C1",
+      "length": 93,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b301c0c017e5e0c37e7e82f86e1012f9669432fa66a532fb66b632fc62fd62fe64f124f226060c97f680378c438168f0c7ff0d1417f104f264f166ef66df66cf66bf66af669f6412b68f6d03c6d433ddc61536e5371017e0f3d0c6213"
+     },
+     {
+      "at": "0x0A3920",
+      "length": 71,
+      "what": "display code (replaces an unused picture)",
+      "new": "02804280dc376513e7016493602300dde63f1f1381f14c0b740451f3710131e08fed621328886d93de2f7d068d5167a3d42ee5024e0b66d3d42d6693e50467a3761d4e4be10b04"
+     },
+     {
+      "at": "0x0A3968",
+      "length": 22,
+      "what": "display code (replaces an unused picture)",
+      "new": "01bb2f12e743d12966a365937610410b750261a37114"
+     },
+     {
+      "at": "0x0A3980",
+      "length": 110,
+      "what": "display code (replaces an unused picture)",
+      "new": "0140e7094180d024e63b65a364d3319c311c310c601175114c0b81f184b161834108311cc907301cd11c4008051e61536210631322288ffb7101353066338d0d3658649361637424d71541081f223418d1147a0e2f421fa1410be4037f104f264f166ef66df66cf66bf66af669f6"
+     },
+     {
+      "at": "0x0A39EF",
+      "length": 43,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f66693d40c760dafb3e5050c01624c3c0800060c0a21d80c0a25040c0a3ac40c0a3ac80c0a22283c08"
+     },
+     {
+      "at": "0x0A3A1B",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "0c0c0a3c08"
+     },
+     {
+      "at": "0x0A3A21",
+      "length": 64,
+      "what": "display code (replaces an unused picture)",
+      "new": "6666ff0c018f080c0a3ad02f866843d11c4f22410b7ff432814005e101622c72c432168d276123848641082228311cc907301cd11440088d21081ed513e604e1"
+     },
+     {
+      "at": "0x0A3A62",
+      "length": 56,
+      "what": "display code (replaces an unused picture)",
+      "new": "d7131f12e12f1f11e1012f12d111410be40361836210661322288ffb7101e12fd70b1f11e1302f123688d109e4031f22410b65837f0c4f26"
+     },
+     {
+      "at": "0x0A3A9B",
+      "length": 21,
+      "what": "display code (replaces an unused picture)",
+      "new": "0b68f6d506afdee6050c013c040c0a3c080c0a3ac8"
+     },
+     {
+      "at": "0x0A3AB1",
+      "length": 14,
+      "what": "display code (replaces an unused picture)",
+      "new": "ffffff0c018f080c0a3ad0534154"
+     },
+     {
+      "at": "0x0A3AC0",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "524546"
+     },
+     {
+      "at": "0x0A3AC4",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "5746"
+     },
+     {
+      "at": "0x0A3AC8",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "5350414e"
+     },
+     {
+      "at": "0x0A3AD0",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "54554e4552"
+     },
+     {
+      "at": "0x0A3AD8",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "4f4646"
+     },
+     {
+      "at": "0x0A3ADC",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "494e5445524e414c"
+     },
+     {
+      "at": "0x0A3AE8",
+      "length": 8,
+      "what": "display code (replaces an unused picture)",
+      "new": "45585445524e414c"
+     },
+     {
+      "at": "0x0A3AF2",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "000041544153"
+     },
+     {
+      "at": "0x0A3AFC",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "4c414d50"
+     },
+     {
+      "at": "0x0A3B04",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "4d414e55414c"
+     },
+     {
+      "at": "0x0A3B0C",
+      "length": 4,
+      "what": "display code (replaces an unused picture)",
+      "new": "356b487a"
+     },
+     {
+      "at": "0x0A3B14",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "31306b487a"
+     },
+     {
+      "at": "0x0A3B1C",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "32306b487a"
+     },
+     {
+      "at": "0x0A3B24",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "35306b487a"
+     },
+     {
+      "at": "0x0A3B2C",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "3130306b487a"
+     },
+     {
+      "at": "0x0A3B34",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "3230306b487a"
+     },
+     {
+      "at": "0x0A3B3C",
+      "length": 6,
+      "what": "display code (replaces an unused picture)",
+      "new": "3530306b487a"
+     },
+     {
+      "at": "0x0A3B44",
+      "length": 7,
+      "what": "display code (replaces an unused picture)",
+      "new": "313030306b487a"
+     },
+     {
+      "at": "0x0A3B4C",
+      "length": 3,
+      "what": "display code (replaces an unused picture)",
+      "new": "f14d01"
+     },
+     {
+      "at": "0x0A3B53",
+      "length": 11,
+      "what": "display code (replaces an unused picture)",
+      "new": "3f434f3757545f76312e31"
+     },
+     {
+      "at": "0x0A3B5F",
+      "length": 96,
+      "what": "display code (replaces an unused picture)",
+      "new": "0e11111111110e040c040404040e0e11010204081f0e11010601110e02060a121f02021f101e0101110e0e101e1111110e1f0102020404040e11110e11110e0e11110f01010e1010121418141201010d1311110f1e11111e11111e0e11010204"
+     },
+     {
+      "at": "0x0A3BC0",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "04"
+     },
+     {
+      "at": "0x0A3BC2",
+      "length": 5,
+      "what": "display code (replaces an unused picture)",
+      "new": "04041f0404"
+     },
+     {
+      "at": "0x0A3BCB",
+      "length": 1,
+      "what": "display code (replaces an unused picture)",
+      "new": "1f"
+     },
+     {
+      "at": "0x0A3BD4",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "0c0c"
+     },
+     {
+      "at": "0x0A3BD8",
+      "length": 17,
+      "what": "display code (replaces an unused picture)",
+      "new": "303132333435363738396b64423f2b2d2e"
+     },
+     {
+      "at": "0x0A3BEA",
+      "length": 16,
+      "what": "display code (replaces an unused picture)",
+      "new": "02f502f602f702f802f48b888c898a8d"
+     },
+     {
+      "at": "0x0A3BFC",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "36393b3e3f4041424344"
+     },
+     {
+      "at": "0x0A3C08",
+      "length": 64,
+      "what": "display code (replaces an unused picture)",
+      "new": "0c0a3ad80c0a3adc0c0a3ae80c0a3af40c0a3afc0c0a3b040c0a3ae40c0a3ae40c0a3b0c0c0a3b140c0a3b1c0c0a3b240c0a3b2c0c0a3b340c0a3b3c0c0a3b44"
+     },
+     {
+      "at": "0x0A3C49",
+      "length": 10,
+      "what": "display code (replaces an unused picture)",
+      "new": "0f420803408a40400b60"
+     },
+     {
+      "at": "0x0A3C54",
+      "length": 2,
+      "what": "display code (replaces an unused picture)",
+      "new": "01f1"
+     },
+     {
+      "at": "0x0A3C58",
+      "length": 39,
+      "what": "display code (replaces an unused picture)",
+      "new": "0c0989cc0c0e46280c0e467c0c0e46d00c0e47240c0e47780c0e47cc0c0e48200c08b4b40c08d0"
+     },
+     {
+      "at": "0x0A3C80",
+      "length": 20,
+      "what": "display code (replaces an unused picture)",
+      "new": "0c08eb4c0c0906980c0921e40c093d300c09587c"
+     }
+    ]
+   }
+  },
+  {
+   "id": "main1.4-tft1.1",
+   "tested": false,
+   "text": "Everything in v1.2, plus menu 154 WF/SCP SPEED: with FAST, scope and waterfall are twice as fast at spans of 100 kHz and below (15). Tested in a simulator only.",
+   "main": {
+    "name": "AH067_V0207X.SFL",
+    "size": 722220,
+    "md5": "009a0c32363f1ff162124d765b7f25e7",
+    "sha256": "02a861d2984b3a48726d8b2a70cb868134b18439d84d4369e0203bb73eeaad6b",
+    "version": "1.4",
+    "checksum": "03685781",
+    "zones": [
+     {
+      "at": "0x007445",
+      "length": 1,
+      "what": "dial stays when the mode changes",
+      "new": "05"
+     },
+     {
+      "at": "0x009FAB",
+      "length": 2,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "3c3d"
+     },
+     {
+      "at": "0x009FFB",
+      "length": 2,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "3c3d"
+     },
+     {
+      "at": "0x00A04B",
+      "length": 2,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "3c3d"
+     },
+     {
+      "at": "0x00A09B",
+      "length": 2,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "3c3d"
+     },
+     {
+      "at": "0x00A0EB",
+      "length": 2,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "3c3d"
+     },
+     {
+      "at": "0x00A13B",
+      "length": 2,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "3c3d"
+     },
+     {
+      "at": "0x00A869",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "03d980"
+     },
+     {
+      "at": "0x00A938",
+      "length": 4,
+      "what": "tuner setting MANUAL",
+      "new": "5a03d9b0"
+     },
+     {
+      "at": "0x00A93D",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "000000"
+     },
+     {
+      "at": "0x00AA64",
+      "length": 8,
+      "what": "tuner setting MANUAL",
+      "new": "5a03d9e000000000"
+     },
+     {
+      "at": "0x00E67F",
+      "length": 3,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "03dd00"
+     },
+     {
+      "at": "0x00E683",
+      "length": 3,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "03dd06"
+     },
+     {
+      "at": "0x01430D",
+      "length": 3,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "03dd0c"
+     },
+     {
+      "at": "0x014311",
+      "length": 3,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "03dd12"
+     },
+     {
+      "at": "0x016979",
+      "length": 1,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "9a"
+     },
+     {
+      "at": "0x0169A5",
+      "length": 1,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "99"
+     },
+     {
+      "at": "0x016A07",
+      "length": 3,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "03e110"
+     },
+     {
+      "at": "0x017550",
+      "length": 4,
+      "what": "tuner setting MANUAL",
+      "new": "5a03d900"
+     },
+     {
+      "at": "0x0175F9",
+      "length": 3,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "03e150"
+     },
+     {
+      "at": "0x017F81",
+      "length": 2,
+      "what": "scope spans 5, 10 and 20 kHz",
+      "new": "1045"
+     },
+     {
+      "at": "0x017F85",
+      "length": 1,
+      "what": "scope spans 5, 10 and 20 kHz",
+      "new": "00"
+     },
+     {
+      "at": "0x01817F",
+      "length": 3,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "03e190"
+     },
+     {
+      "at": "0x01874F",
+      "length": 1,
+      "what": "dial stays when the mode changes",
+      "new": "aa"
+     },
+     {
+      "at": "0x018C33",
+      "length": 3,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "03e1d0"
+     },
+     {
+      "at": "0x0191DC",
+      "length": 1,
+      "what": "dial stays when the mode changes",
+      "new": "72"
+     },
+     {
+      "at": "0x019641",
+      "length": 3,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "03e210"
+     },
+     {
+      "at": "0x01A3CA",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "5a03d940000000"
+     },
+     {
+      "at": "0x01A3D2",
+      "length": 2,
+      "what": "tuner setting MANUAL",
+      "new": "0000"
+     },
+     {
+      "at": "0x01C969",
+      "length": 3,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "03e250"
+     },
+     {
+      "at": "0x01CC6B",
+      "length": 1,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "01"
+     },
+     {
+      "at": "0x01DD2F",
+      "length": 1,
+      "what": "scope spans 5, 10 and 20 kHz",
+      "new": "00"
+     },
+     {
+      "at": "0x01DF32",
+      "length": 4,
+      "what": "tuner setting MANUAL",
+      "new": "5a03d920"
+     },
+     {
+      "at": "0x01E0A7",
+      "length": 3,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "03e290"
+     },
+     {
+      "at": "0x021899",
+      "length": 1,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "9b"
+     },
+     {
+      "at": "0x02793D",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "03daf0"
+     },
+     {
+      "at": "0x0284F0",
+      "length": 2,
+      "what": "extended transmit ranges",
+      "new": "0000"
+     },
+     {
+      "at": "0x028502",
+      "length": 2,
+      "what": "extended transmit ranges",
+      "new": "0000"
+     },
+     {
+      "at": "0x028552",
+      "length": 3,
+      "what": "extended transmit ranges",
+      "new": "02faf0"
+     },
+     {
+      "at": "0x02855B",
+      "length": 3,
+      "what": "extended transmit ranges",
+      "new": "567dff"
+     },
+     {
+      "at": "0x02BFD4",
+      "length": 8,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "5a03e00000000000"
+     },
+     {
+      "at": "0x02C432",
+      "length": 8,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "5a03de4000000000"
+     },
+     {
+      "at": "0x02CC78",
+      "length": 8,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "5a03dc9000000000"
+     },
+     {
+      "at": "0x02D052",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "5a03dc50000000"
+     },
+     {
+      "at": "0x02D70B",
+      "length": 3,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "03dd18"
+     },
+     {
+      "at": "0x02D70F",
+      "length": 3,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "03dd1e"
+     },
+     {
+      "at": "0x02DFFF",
+      "length": 3,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "03dd24"
+     },
+     {
+      "at": "0x02E003",
+      "length": 3,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "03dd2a"
+     },
+     {
+      "at": "0x02E2C7",
+      "length": 1,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "9a"
+     },
+     {
+      "at": "0x02E2E5",
+      "length": 1,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "9a"
+     },
+     {
+      "at": "0x02E300",
+      "length": 6,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "5e03e0a00000"
+     },
+     {
+      "at": "0x02E333",
+      "length": 1,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "9a"
+     },
+     {
+      "at": "0x02FA04",
+      "length": 2,
+      "what": "version name",
+      "new": "dc80"
+     },
+     {
+      "at": "0x02FA11",
+      "length": 1,
+      "what": "version name",
+      "new": "0a"
+     },
+     {
+      "at": "0x02FDE2",
+      "length": 6,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "5a03de000000"
+     },
+     {
+      "at": "0x02FED2",
+      "length": 8,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "5a03df8000000000"
+     },
+     {
+      "at": "0x030C10",
+      "length": 8,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "5a03dcc000000000"
+     },
+     {
+      "at": "0x031680",
+      "length": 8,
+      "what": "tuner setting MANUAL",
+      "new": "5a03dc0000000000"
+     },
+     {
+      "at": "0x035B0C",
+      "length": 8,
+      "what": "tuner setting MANUAL",
+      "new": "5a03dc3000000000"
+     },
+     {
+      "at": "0x03D900",
+      "length": 22,
+      "what": "tuner setting MANUAL",
+      "new": "68180c80e0f8e8078801a8064502f805140868985470"
+     },
+     {
+      "at": "0x03D920",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "6a2800"
+     },
+     {
+      "at": "0x03D924",
+      "length": 22,
+      "what": "tuner setting MANUAL",
+      "new": "8ff9a83547045a01dc386850e0f8c00568d05a01c95c"
+     },
+     {
+      "at": "0x03D940",
+      "length": 22,
+      "what": "tuner setting MANUAL",
+      "new": "7a010001c8d8a80546087a010003d960f8005a019f0c"
+     },
+     {
+      "at": "0x03D960",
+      "length": 16,
+      "what": "tuner setting MANUAL",
+      "new": "4d414e55414c20202020202020202020"
+     },
+     {
+      "at": "0x03D980",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "6a2800"
+     },
+     {
+      "at": "0x03D984",
+      "length": 15,
+      "what": "tuner setting MANUAL",
+      "new": "b449e807a80547045a00a8986a2800"
+     },
+     {
+      "at": "0x03D994",
+      "length": 16,
+      "what": "tuner setting MANUAL",
+      "new": "b7114604040154705e03dac006fe5470"
+     },
+     {
+      "at": "0x03D9B0",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "6a2800"
+     },
+     {
+      "at": "0x03D9B4",
+      "length": 13,
+      "what": "tuner setting MANUAL",
+      "new": "b449e807a805470cf8006aa800"
+     },
+     {
+      "at": "0x03D9C2",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "20215a00a9406a2800"
+     },
+     {
+      "at": "0x03D9CC",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "b710d8016aa800"
+     },
+     {
+      "at": "0x03D9D4",
+      "length": 5,
+      "what": "tuner setting MANUAL",
+      "new": "b7106a3800"
+     },
+     {
+      "at": "0x03D9DA",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "2008707054706a2800"
+     },
+     {
+      "at": "0x03D9E4",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "b449e807a805470c6a3000"
+     },
+     {
+      "at": "0x03D9F0",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "202073705a00aa6c6a2800"
+     },
+     {
+      "at": "0x03D9FC",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "b710587000a26a2800"
+     },
+     {
+      "at": "0x03DA06",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "b711586000986a3000"
+     },
+     {
+      "at": "0x03DA10",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "202073705860008c6a3000"
+     },
+     {
+      "at": "0x03DA1C",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "20147300586000806a3000"
+     },
+     {
+      "at": "0x03DA28",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "204e7350586000746a2800"
+     },
+     {
+      "at": "0x03DA34",
+      "length": 17,
+      "what": "tuner setting MANUAL",
+      "new": "97705860006a5e035bde586000626a2800"
+     },
+     {
+      "at": "0x03DA46",
+      "length": 27,
+      "what": "tuner setting MANUAL",
+      "new": "2426586000585e035bfc584000505e03149ea8084502f8076aa800"
+     },
+     {
+      "at": "0x03DA62",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "b715790075306ba000"
+     },
+     {
+      "at": "0x03DA6C",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "b712f8006aa800"
+     },
+     {
+      "at": "0x03DA74",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "b714f8016aa800"
+     },
+     {
+      "at": "0x03DA7C",
+      "length": 5,
+      "what": "tuner setting MANUAL",
+      "new": "b7116a3800"
+     },
+     {
+      "at": "0x03DA82",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "202170206a3800"
+     },
+     {
+      "at": "0x03DA8A",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "202170706a3800"
+     },
+     {
+      "at": "0x03DA92",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "202170606a3800"
+     },
+     {
+      "at": "0x03DA9A",
+      "length": 16,
+      "what": "tuner setting MANUAL",
+      "new": "200870705e00493c54705e0049785470"
+     },
+     {
+      "at": "0x03DAC0",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "6a2800"
+     },
+     {
+      "at": "0x03DAC4",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "b711a8014618f8026aa800"
+     },
+     {
+      "at": "0x03DAD0",
+      "length": 5,
+      "what": "tuner setting MANUAL",
+      "new": "b7116a3800"
+     },
+     {
+      "at": "0x03DAD6",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "202172606a3800"
+     },
+     {
+      "at": "0x03DADE",
+      "length": 6,
+      "what": "tuner setting MANUAL",
+      "new": "201170305470"
+     },
+     {
+      "at": "0x03DAF0",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "6a2800"
+     },
+     {
+      "at": "0x03DAF4",
+      "length": 15,
+      "what": "tuner setting MANUAL",
+      "new": "b7115870007ea801586000926a2800"
+     },
+     {
+      "at": "0x03DB04",
+      "length": 13,
+      "what": "tuner setting MANUAL",
+      "new": "b449e807a805586000626a2800"
+     },
+     {
+      "at": "0x03DB12",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "2012e8e8586000566a3000"
+     },
+     {
+      "at": "0x03DB1E",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "201373105860004a6a3000"
+     },
+     {
+      "at": "0x03DB2A",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "200b73705860001a6a2800"
+     },
+     {
+      "at": "0x03DB36",
+      "length": 25,
+      "what": "tuner setting MANUAL",
+      "new": "b714586000345c00009e7920714858500028580000286a2800"
+     },
+     {
+      "at": "0x03DB50",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "b7144612f8016aa800"
+     },
+     {
+      "at": "0x03DB5A",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "b714790075306ba000"
+     },
+     {
+      "at": "0x03DB64",
+      "length": 23,
+      "what": "tuner setting MANUAL",
+      "new": "b7125c0000740d00586000045e03dac05a00511c6a2800"
+     },
+     {
+      "at": "0x03DB7C",
+      "length": 8,
+      "what": "tuner setting MANUAL",
+      "new": "b449e807a8055870"
+     },
+     {
+      "at": "0x03DB85",
+      "length": 6,
+      "what": "tuner setting MANUAL",
+      "new": "eef8006aa800"
+     },
+     {
+      "at": "0x03DB8C",
+      "length": 4,
+      "what": "tuner setting MANUAL",
+      "new": "b7105800"
+     },
+     {
+      "at": "0x03DB91",
+      "length": 4,
+      "what": "tuner setting MANUAL",
+      "new": "e26a3000"
+     },
+     {
+      "at": "0x03DB96",
+      "length": 6,
+      "what": "tuner setting MANUAL",
+      "new": "200b73705860"
+     },
+     {
+      "at": "0x03DB9D",
+      "length": 4,
+      "what": "tuner setting MANUAL",
+      "new": "d66a2800"
+     },
+     {
+      "at": "0x03DBA2",
+      "length": 11,
+      "what": "tuner setting MANUAL",
+      "new": "242646045e0355086a3800"
+     },
+     {
+      "at": "0x03DBAE",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "202172706a3800"
+     },
+     {
+      "at": "0x03DBB6",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "202172606a3800"
+     },
+     {
+      "at": "0x03DBBE",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "20217220f8006aa800"
+     },
+     {
+      "at": "0x03DBC8",
+      "length": 5,
+      "what": "tuner setting MANUAL",
+      "new": "b7116a3800"
+     },
+     {
+      "at": "0x03DBCE",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "200870706a3800"
+     },
+     {
+      "at": "0x03DBD6",
+      "length": 6,
+      "what": "tuner setting MANUAL",
+      "new": "200c70705800"
+     },
+     {
+      "at": "0x03DBDD",
+      "length": 4,
+      "what": "tuner setting MANUAL",
+      "new": "966a2900"
+     },
+     {
+      "at": "0x03DBE2",
+      "length": 7,
+      "what": "tuner setting MANUAL",
+      "new": "23fa17516b2000"
+     },
+     {
+      "at": "0x03DBEA",
+      "length": 13,
+      "what": "tuner setting MANUAL",
+      "new": "b71219104404790000006ba000"
+     },
+     {
+      "at": "0x03DBF8",
+      "length": 4,
+      "what": "tuner setting MANUAL",
+      "new": "b7125470"
+     },
+     {
+      "at": "0x03DC00",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "6a3000"
+     },
+     {
+      "at": "0x03DC04",
+      "length": 9,
+      "what": "tuner setting MANUAL",
+      "new": "2021737047146a3800"
+     },
+     {
+      "at": "0x03DC0E",
+      "length": 13,
+      "what": "tuner setting MANUAL",
+      "new": "b711a00046045a03168a6a2800"
+     },
+     {
+      "at": "0x03DC1C",
+      "length": 6,
+      "what": "tuner setting MANUAL",
+      "new": "b7155a03168c"
+     },
+     {
+      "at": "0x03DC30",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "6a3800"
+     },
+     {
+      "at": "0x03DC34",
+      "length": 13,
+      "what": "tuner setting MANUAL",
+      "new": "b711a00146045a035b886a3000"
+     },
+     {
+      "at": "0x03DC42",
+      "length": 8,
+      "what": "tuner setting MANUAL",
+      "new": "202173605a035b14"
+     },
+     {
+      "at": "0x03DC50",
+      "length": 3,
+      "what": "tuner setting MANUAL",
+      "new": "6a3800"
+     },
+     {
+      "at": "0x03DC54",
+      "length": 13,
+      "what": "tuner setting MANUAL",
+      "new": "b710a00047045a02d05c6a3000"
+     },
+     {
+      "at": "0x03DC62",
+      "length": 8,
+      "what": "tuner setting MANUAL",
+      "new": "201673005a02d05a"
+     },
+     {
+      "at": "0x03DC80",
+      "length": 13,
+      "what": "version name",
+      "new": "434f3757545f76312e34202020"
+     },
+     {
+      "at": "0x03DC90",
+      "length": 3,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "6a3000"
+     },
+     {
+      "at": "0x03DC94",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "204e7350460e6a3000"
+     },
+     {
+      "at": "0x03DC9E",
+      "length": 13,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "2021737046045a02cc8c6a3800"
+     },
+     {
+      "at": "0x03DCAC",
+      "length": 12,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b70ba0014602f8005a02cca2"
+     },
+     {
+      "at": "0x03DCC0",
+      "length": 3,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "6a3000"
+     },
+     {
+      "at": "0x03DCC4",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "204e7350460e6a3000"
+     },
+     {
+      "at": "0x03DCCE",
+      "length": 13,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "2021737046045a030c246a3800"
+     },
+     {
+      "at": "0x03DCDC",
+      "length": 14,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b70ba00146045a030c4a5a030c68"
+     },
+     {
+      "at": "0x03DD00",
+      "length": 57,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "fb3c58000044fb3d5800003efb3c58000060fb3d5800005a5c00001a40125c00001e400c5c00000e54705c00001254706eb8000154706a2800"
+     },
+     {
+      "at": "0x03DD3A",
+      "length": 9,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "b449e80754706a2800"
+     },
+     {
+      "at": "0x03DD44",
+      "length": 23,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "b448e80f54705e03dfb046186df35e01446a6d736a3800"
+     },
+     {
+      "at": "0x03DD5C",
+      "length": 15,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "201072205c00001a5e0048f66a3800"
+     },
+     {
+      "at": "0x03DD6C",
+      "length": 29,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "2009700054705e03dfb046045c0000025470ab3d47105e00a9167a0100"
+     },
+     {
+      "at": "0x03DD8A",
+      "length": 11,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "b449f206fa07400a7a0100"
+     },
+     {
+      "at": "0x03DD96",
+      "length": 13,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "b448f208fa0f681816a86a3000"
+     },
+     {
+      "at": "0x03DDA4",
+      "length": 41,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "20107320460a0a081c28450cf80040080c8846020c281a08170a681016a0140868987901025d7a0300"
+     },
+     {
+      "at": "0x03DDCE",
+      "length": 9,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "b4485e0085226a3800"
+     },
+     {
+      "at": "0x03DDD8",
+      "length": 7,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "200870706a3800"
+     },
+     {
+      "at": "0x03DDE0",
+      "length": 7,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "200c70706a3800"
+     },
+     {
+      "at": "0x03DDE8",
+      "length": 6,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "202770405470"
+     },
+     {
+      "at": "0x03DE00",
+      "length": 3,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "6a2800"
+     },
+     {
+      "at": "0x03DE04",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "2af0a84d461a6a3800"
+     },
+     {
+      "at": "0x03DE0E",
+      "length": 11,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "2af1a0014610f8016aa800"
+     },
+     {
+      "at": "0x03DE1A",
+      "length": 5,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b7006aa800"
+     },
+     {
+      "at": "0x03DE20",
+      "length": 8,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b70b54705a02fde8"
+     },
+     {
+      "at": "0x03DE40",
+      "length": 3,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "6a3800"
+     },
+     {
+      "at": "0x03DE44",
+      "length": 13,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b70ba001586000fef3016a3000"
+     },
+     {
+      "at": "0x03DE52",
+      "length": 11,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "200b7370470270736a3000"
+     },
+     {
+      "at": "0x03DE5E",
+      "length": 11,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "fba47320470270636a3000"
+     },
+     {
+      "at": "0x03DE6A",
+      "length": 11,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "200d7340470270536a3000"
+     },
+     {
+      "at": "0x03DE76",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "20217370460a6a3000"
+     },
+     {
+      "at": "0x03DE80",
+      "length": 13,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "204e73504704704370636a3800"
+     },
+     {
+      "at": "0x03DE8E",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b700a001470e6a2800"
+     },
+     {
+      "at": "0x03DE98",
+      "length": 13,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b7031538e8c0587000a86a2800"
+     },
+     {
+      "at": "0x03DEA6",
+      "length": 13,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "2029e8785860009cf8006aa800"
+     },
+     {
+      "at": "0x03DEB4",
+      "length": 5,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b7007a0200"
+     },
+     {
+      "at": "0x03DEBA",
+      "length": 7,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b70201006ba200"
+     },
+     {
+      "at": "0x03DEC2",
+      "length": 15,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "25d8f87a01736ca801736ca36a2800"
+     },
+     {
+      "at": "0x03DED2",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "24c901736ca86a2800"
+     },
+     {
+      "at": "0x03DEDC",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b30301736ca86a2800"
+     },
+     {
+      "at": "0x03DEE6",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "24db01736ca86a2800"
+     },
+     {
+      "at": "0x03DEF0",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "24da01736ca86a2800"
+     },
+     {
+      "at": "0x03DEFA",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "242a01736ca86a2800"
+     },
+     {
+      "at": "0x03DF04",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "24dd01736ca87a0100"
+     },
+     {
+      "at": "0x03DF0E",
+      "length": 23,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b702f008f8006c1b08b81a0046f86898790000096ba000"
+     },
+     {
+      "at": "0x03DF26",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "25dc790000006ba000"
+     },
+     {
+      "at": "0x03DF30",
+      "length": 7,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "25def8016aa800"
+     },
+     {
+      "at": "0x03DF38",
+      "length": 5,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b7016a3800"
+     },
+     {
+      "at": "0x03DF3E",
+      "length": 7,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "202970606a3800"
+     },
+     {
+      "at": "0x03DF46",
+      "length": 7,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "f60270706a3000"
+     },
+     {
+      "at": "0x03DF4E",
+      "length": 8,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "202973605a02c43a"
+     },
+     {
+      "at": "0x03DF80",
+      "length": 3,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "6a3800"
+     },
+     {
+      "at": "0x03DF84",
+      "length": 11,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b701a001460cf8006aa800"
+     },
+     {
+      "at": "0x03DF90",
+      "length": 9,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "b7015a02feda6a3800"
+     },
+     {
+      "at": "0x03DF9A",
+      "length": 8,
+      "what": "voltage, SWR/ALC/PO values for the display",
+      "new": "202970305a02feda"
+     },
+     {
+      "at": "0x03DFB0",
+      "length": 9,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "5e035bde463a6a3000"
+     },
+     {
+      "at": "0x03DFBA",
+      "length": 9,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "204e735046306a3000"
+     },
+     {
+      "at": "0x03DFC4",
+      "length": 9,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "205a737046266a3000"
+     },
+     {
+      "at": "0x03DFCE",
+      "length": 9,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "205f7370461c6a3000"
+     },
+     {
+      "at": "0x03DFD8",
+      "length": 9,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "2064737046126a3000"
+     },
+     {
+      "at": "0x03DFE2",
+      "length": 9,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "2065737046086a3000"
+     },
+     {
+      "at": "0x03DFEC",
+      "length": 6,
+      "what": "buttons TUNER and WF SPAN",
+      "new": "206673705470"
+     },
+     {
+      "at": "0x03E000",
+      "length": 3,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "6a3800"
+     },
+     {
+      "at": "0x03E004",
+      "length": 9,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "9989a00346586a3000"
+     },
+     {
+      "at": "0x03E00E",
+      "length": 9,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b4487370474e6a3800"
+     },
+     {
+      "at": "0x03E018",
+      "length": 9,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b70ba00146446b2000"
+     },
+     {
+      "at": "0x03E022",
+      "length": 11,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "997e7920045642386b2100"
+     },
+     {
+      "at": "0x03E02F",
+      "length": 4,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "f66b2000"
+     },
+     {
+      "at": "0x03E034",
+      "length": 11,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b7160d19190144086b2000"
+     },
+     {
+      "at": "0x03E041",
+      "length": 14,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "f8090179211e3d45160d906ba000"
+     },
+     {
+      "at": "0x03E050",
+      "length": 9,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b716790000006ba000"
+     },
+     {
+      "at": "0x03E05A",
+      "length": 11,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "99825a02bfe054706a3000"
+     },
+     {
+      "at": "0x03E066",
+      "length": 9,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "2007733047f46b2000"
+     },
+     {
+      "at": "0x03E071",
+      "length": 4,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "f66ba000"
+     },
+     {
+      "at": "0x03E076",
+      "length": 6,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b7165a02bfe0"
+     },
+     {
+      "at": "0x03E0A0",
+      "length": 18,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "7a110001a540a89946067a010003e0c05470"
+     },
+     {
+      "at": "0x03E0C0",
+      "length": 72,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "3135342053434f50452020202020202057462f5343502053504545442020202020202020202020204e4f524d414c2020202020202020202046415354202020202020202020202020"
+     },
+     {
+      "at": "0x03E110",
+      "length": 15,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "a89947045a02c38e0bf70bf76a3800"
+     },
+     {
+      "at": "0x03E120",
+      "length": 6,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b44870705470"
+     },
+     {
+      "at": "0x03E150",
+      "length": 15,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "a89947045a02c38e0bf70bf76a3800"
+     },
+     {
+      "at": "0x03E160",
+      "length": 6,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b44872705470"
+     },
+     {
+      "at": "0x03E190",
+      "length": 15,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "a89947045a02c38e0bf70bf76a3000"
+     },
+     {
+      "at": "0x03E1A0",
+      "length": 8,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b44873705a0183fa"
+     },
+     {
+      "at": "0x03E1D0",
+      "length": 15,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "a89947045a02c38e0bf70bf76a3800"
+     },
+     {
+      "at": "0x03E1E0",
+      "length": 6,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b44872705470"
+     },
+     {
+      "at": "0x03E210",
+      "length": 21,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "a89947045a02c38e0bf70bf77a010003e0e86a3000"
+     },
+     {
+      "at": "0x03E226",
+      "length": 8,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b44873705a01992e"
+     },
+     {
+      "at": "0x03E250",
+      "length": 15,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "a89947045a02c38e0bf70bf76a2800"
+     },
+     {
+      "at": "0x03E260",
+      "length": 17,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "8ff9a8304708a83147105a01c9586a3800"
+     },
+     {
+      "at": "0x03E272",
+      "length": 11,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b44872705a01c95c6a3800"
+     },
+     {
+      "at": "0x03E27E",
+      "length": 8,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b44870705a01c95c"
+     },
+     {
+      "at": "0x03E290",
+      "length": 15,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "a89947045a02c38e0bf70bf76a3000"
+     },
+     {
+      "at": "0x03E2A0",
+      "length": 8,
+      "what": "menu 154 WF/SCP SPEED",
+      "new": "b44873705a01e372"
      }
     ]
    },
