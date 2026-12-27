@@ -21,7 +21,7 @@ This repository contains none of Yaesu's firmware. Please do not ask for the fil
 **Open <https://stdevpavelmc.github.io/FT-991A_co7wt_blend/>**
 1. Read and tick the five confirmations.
 2. Choose the version. *Confirmed on a radio* is the safer choice; *Not tested on a radio yet* has only run in a simulator.
-3. Add Yaesu's ZIP as you downloaded it, or the two files from it. The page finds the right files in the ZIP by their MD5 and says what is wrong with anything else.
+3. Add Yaesu's ZIP files as you downloaded them, or the two files from them. The page finds the right files in a ZIP by their MD5 and says what is wrong with anything else.
 4. Press **Patch both files**.
 5. Download both. An **X** at the end of the name means experimental: `AH067_V0207X.SFL` and `TFT_AH067M_V02-00X.bin`.
 

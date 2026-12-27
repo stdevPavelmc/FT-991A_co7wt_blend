@@ -212,6 +212,23 @@ Since MAIN v1.2 and TFT v1.1, both needed. They fill the two empty buttons on th
 
 ![Taps and MULTI](imgs/buttons.gif)<br>*Click to play it*
 
+## Thanks
+
+This firmware owes a lot to the research of **fregster** (Paul Fryer) and to the ideas of **OK2HAM** and **R3NB** (Black Cat). Thanks also to M0OAI, SP9TKN, JL1LYE, rfrht, rwjblue and JamesL787, whose projects we learned from.
+Who gave what, with links and licences: [CREDITS.md](CREDITS.md).
+
+## Licence
+
+Copyright (C) 2026 Pavel Milanes, CO7WT
+
+This program is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License**, version 3 or, at your option,
+any later version, as published by the Free Software Foundation. It comes **without any warranty**. The full text is in [LICENSE](LICENSE).
+
+It covers this project's own code, patches and texts. It does **not** cover:
+- **Yaesu's firmware**, which belongs to Yaesu. This licence gives nobody a right to pass on Yaesu's files or patched images. Patch your own copy.
+- The graphics of Yaesu's display that can be seen in the pictures, and the names Yaesu and FT-991A.
+- The parts from fregster/FT991-A, which keep their MIT licence. The notice is in [CREDITS.md](CREDITS.md).
+
 ---
 
 Yaesu and FT-991A are names of their owner, used here only to say which radio this is for.
