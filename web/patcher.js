@@ -359,7 +359,7 @@ else document.addEventListener("DOMContentLoaded", () => {
     for (const r of db.releases) {
       const l = el("label", "release"), i = el("input"), t = el("span");
       i.type = "radio"; i.name = "release"; i.value = r.id; i.id = "release-" + r.id.replace(/\W/g, "-");
-      i.checked = !!r.tested && !document.querySelector("input[name=release]:checked");
+      i.checked = r === db.releases.filter(x => x.tested).pop();            // the newest one confirmed on a radio
       i.addEventListener("change", () => { clearResult(); refresh(); });
       t.append(el("strong", "", `MAIN v${r.main.version} and TFT v${r.tft.version}`), el("em", r.tested ? "good" : "wait", r.tested ? "Confirmed on a radio" : "Not tested on a radio yet"), el("span", "", r.text));
       l.append(i, t);

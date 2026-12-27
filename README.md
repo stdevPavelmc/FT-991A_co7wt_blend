@@ -1,4 +1,4 @@
-# Features added to the FT-991A firmware (MAIN CO7WT_v1.2, TFT CO7WT_v1.1)
+# Features added to the FT-991A firmware (MAIN CO7WT_v1.4, TFT CO7WT_v1.1)
 
 > # ⚠️ EXPERIMENTAL FIRMWARE, AT YOUR OWN RISK
 > **Flashing this can leave your radio dead and in need of repair, and may end your warranty. You do it entirely under your own responsibility.**
@@ -11,19 +11,20 @@ Yaesu's firmware, only the changes.
 
 For the **FT-991A only**, on top of Yaesu's MAIN V02-07 and TFT V02-00.
 
-**State:** MAIN v1.0 and TFT v1.0 work on a real FT-991A (Pavel, CO7WT, 2026-12-26). Every feature is tested in the simulator; on the radio they
+**State:** MAIN up to v1.2 and TFT up to v1.1 work on a real FT-991A (Pavel, CO7WT, 2026-12-27). Every feature is tested in the simulator; on the radio they
 have not been checked one by one, and the accuracy of voltage, SWR and dB per line has not been measured.
 All pictures are the real firmware running in the simulator, stock before and patched after. The signals and the meter readings are invented.
 A yellow circle in an animation is a finger on the screen; the text line below the picture is not part of the display.
 
 ## Versions
 
-MAIN and TFT have their own number; only the one that changes goes up. Current: **MAIN v1.2** and **TFT v1.1**, used together.
+MAIN and TFT have their own number; only the one that changes goes up. Current: **MAIN v1.4** and **TFT v1.1**, used together.
 
 | Version | New |
 |---|---|
-| MAIN v1.2, TFT v1.1 | buttons TUNER and WF SPAN (14). **Pending Testing on the Radio** |
-| MAIN v1.1 | SWR and power with every tuner (13); far fewer messages to the display while the internal tuner searches, the S scale no longer flashes **Pending Testing on the Radio** |
+| MAIN v1.4 | menu 154 WF/SCP SPEED: scope and waterfall twice as fast up to 100 kHz (15). **Pending Testing on the Radio** |
+| MAIN v1.2, TFT v1.1 | buttons TUNER and WF SPAN (14). **Confirmed on a radio** |
+| MAIN v1.1 | SWR and power with every tuner (13); far fewer messages to the display while the internal tuner searches, the S scale no longer flashes. **Confirmed on a radio** |
 | MAIN v1.0, TFT v1.0 | features 1 to 12  **Confirmed on a radio** |
 
 ## Features
@@ -44,8 +45,9 @@ Featured marked with ✅ are tested on a real radio, ⏳ means pending testing o
 | 10 | ✅ [Manual tuning carrier](#10-manual-tuning-carrier) | menu 141, TUNE key | MAIN |
 | 11 | ✅ [Extended transmit ranges](#11-extended-transmit-ranges) | not on the screen | MAIN |
 | 12 | ✅ [Version name](#12-version-name) | version screen | MAIN + TFT |
-| 13 | ⏳ [SWR and power with every tuner](#13-swr-and-power-with-every-tuner) | meter, TUNE key | MAIN, since v1.1 |
-| 14 | ⏳ [Buttons TUNER and WF SPAN](#14-buttons-tuner-and-wf-span) | F(M-LIST) menu, MULTI | MAIN since v1.2, TFT since v1.1 |
+| 13 | ✅ [SWR and power with every tuner](#13-swr-and-power-with-every-tuner) | meter, TUNE key | MAIN, since v1.1 |
+| 14 | ✅ [Buttons TUNER and WF SPAN](#14-buttons-tuner-and-wf-span) | F(M-LIST) menu, MULTI | MAIN since v1.2, TFT since v1.1 |
+| 15 | ⏳ [Faster scope and waterfall](#15-faster-scope-and-waterfall) | menu 154 | MAIN, since v1.4 |
 
 ---
 
@@ -180,7 +182,7 @@ Hold A=B and A/B while switching on. DSP and C4FM keep their own numbers; the si
 |---|---|
 | ![Main V02-07, TFT V02-00](imgs/version-before.png) | ![Main and TFT CO7WT_v1.0](imgs/version-after.png) |
 
-The picture is from v1.0. Now `Main:` shows CO7WT_v1.2 and `TFT :` CO7WT_v1.1.
+The picture is from v1.0. Now `Main:` shows CO7WT_v1.4 and `TFT :` CO7WT_v1.1.
 
 CAT still answers 02-07.
 
@@ -211,6 +213,22 @@ Since MAIN v1.2 and TFT v1.1, both needed. They fill the two empty buttons on th
 - Like the other functions, each can be moved to F1-F4 with SWAP.
 
 ![Taps and MULTI](imgs/buttons.gif)<br>*Click to play it*
+
+## 15. Faster scope and waterfall
+
+Since MAIN v1.4: menu **154 WF/SCP SPEED**, the last one, with **NORMAL** (the default) and **FAST**. CAT: EX1540; and EX1541;
+
+| Before turning it on | FAST chosen |
+|---|---|
+| ![Menu 154 at NORMAL](imgs/speed-menu-normal.png) | ![Menu 154 at FAST](imgs/speed-menu-fast.png) |
+
+- **FAST is twice as fast as NORMAL**: 8.8 sweeps per second instead of 4.5. Every sweep is one new line of the waterfall, so the same height shows half the time.
+- **FAST only works with spans of 100 kHz and below** (5, 10, 20, 50, 100 kHz). At 200, 500 and 1000 kHz the speed is NORMAL, whatever the menu says: faster,
+  the scope's filter could not follow and signals would look weaker.
+- It needs our TFT, v1.0 or later. With Yaesu's TFT the speed is always NORMAL.
+- CAT, dial, keys and PTT react as before, also with CAT commands sent without a pause at 38400 baud (measured in the simulator).
+
+![NORMAL and FAST side by side](imgs/fast-scope.gif)<br>*Both in real time, span 100 kHz*
 
 ## Thanks
 
