@@ -1,4 +1,4 @@
-# Features added to the FT-991A firmware (MAIN CO7WT_v1.4, TFT CO7WT_v1.1)
+# Features added to the FT-991A firmware (MAIN CO7WT_v1.5, TFT CO7WT_v1.1)
 
 > # ⚠️ EXPERIMENTAL FIRMWARE, AT YOUR OWN RISK
 > **Flashing this can leave your radio dead and in need of repair, and may end your warranty. You do it entirely under your own responsibility.**
@@ -18,10 +18,11 @@ A yellow circle in an animation is a finger on the screen; the text line below t
 
 ## Versions
 
-MAIN and TFT have their own number; only the one that changes goes up. Current: **MAIN v1.4** and **TFT v1.1**, used together.
+MAIN and TFT have their own number; only the one that changes goes up. Current: **MAIN v1.5** and **TFT v1.1**, used together.
 
 | Version | New |
 |---|---|
+| MAIN v1.5 | menus 155-158: your own ranges for the automatic repeater shift (16). **Pending Testing on the Radio** |
 | MAIN v1.4 | menu 154 WF/SCP SPEED: scope and waterfall twice as fast up to 100 kHz (15). **Pending Testing on the Radio** |
 | MAIN v1.2, TFT v1.1 | buttons TUNER and WF SPAN (14). **Confirmed on a radio** |
 | MAIN v1.1 | SWR and power with every tuner (13); far fewer messages to the display while the internal tuner searches, the S scale no longer flashes. **Confirmed on a radio** |
@@ -48,6 +49,7 @@ Featured marked with ✅ are tested on a real radio, ⏳ means pending testing o
 | 13 | ✅ [SWR and power with every tuner](#13-swr-and-power-with-every-tuner) | meter, TUNE key | MAIN, since v1.1 |
 | 14 | ✅ [Buttons TUNER and WF SPAN](#14-buttons-tuner-and-wf-span) | F(M-LIST) menu, MULTI | MAIN since v1.2, TFT since v1.1 |
 | 15 | ⏳ [Faster scope and waterfall](#15-faster-scope-and-waterfall) | menu 154 | MAIN, since v1.4 |
+| 16 | ⏳ [ARS ranges](#16-ars-ranges) | menus 155 to 158 | MAIN, since v1.5 |
 
 ---
 
@@ -182,7 +184,7 @@ Hold A=B and A/B while switching on. DSP and C4FM keep their own numbers; the si
 |---|---|
 | ![Main V02-07, TFT V02-00](imgs/version-before.png) | ![Main and TFT CO7WT_v1.0](imgs/version-after.png) |
 
-The picture is from v1.0. Now `Main:` shows CO7WT_v1.4 and `TFT :` CO7WT_v1.1.
+The picture is from v1.0. Now `Main:` shows CO7WT_v1.5 and `TFT :` CO7WT_v1.1.
 
 CAT still answers 02-07.
 
@@ -216,7 +218,7 @@ Since MAIN v1.2 and TFT v1.1, both needed. They fill the two empty buttons on th
 
 ## 15. Faster scope and waterfall
 
-Since MAIN v1.4: menu **154 WF/SCP SPEED**, the last one, with **NORMAL** (the default) and **FAST**. CAT: EX1540; and EX1541;
+Since MAIN v1.4: menu **154 WF/SCP SPEED**, with **NORMAL** (the default) and **FAST**. CAT: EX1540; and EX1541;
 
 | Before turning it on | FAST chosen |
 |---|---|
@@ -229,6 +231,25 @@ Since MAIN v1.4: menu **154 WF/SCP SPEED**, the last one, with **NORMAL** (the d
 - CAT, dial, keys and PTT react as before, also with CAT commands sent without a pause at 38400 baud (measured in the simulator).
 
 ![NORMAL and FAST side by side](imgs/fast-scope.gif)<br>*Both in real time, span 100 kHz*
+
+## 16. ARS ranges
+
+Since MAIN v1.5. ARS, the automatic repeater shift of menus 084 and 085, works in ranges that Yaesu fixed for each region. Now you set them:
+
+| Menu | Default | Limits | Step |
+|---|---|---|---|
+| **155 VHF RPT START** | 145.110 MHz | 144 to 148 MHz | 5 kHz |
+| **156 VHF RPT STOP** | 145.590 MHz | the same | 5 kHz |
+| **157 UHF RPT START** | 439.000 MHz | 430 to 450 MHz | 25 kHz |
+| **158 UHF RPT STOP** | 439.200 MHz | the same | 25 kHz |
+
+![Menus 156 to 158](imgs/ars-menu.png)
+
+- From START to STOP, both included, FM transmits **below** the receive frequency by menu 082 RPT SHIFT 144MHz or 083 RPT SHIFT 430MHz.
+- **Check menu 083.** Its factory value depends on the region: 5 MHz, 1.6 MHz or 7.6 MHz.
+- Menus 084 and 085 must be ON, as before. In some regions 084 is OFF from the factory.
+- These ranges replace Yaesu's, one for each band. With the defaults a repeater at 145.700 MHz no longer gets its shift: set STOP to 145.800.
+- CAT in kHz: `EX155145110;`
 
 ## Thanks
 

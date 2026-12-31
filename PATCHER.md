@@ -38,6 +38,8 @@ To check a downloaded file later, add it in step 3: the page tells you whether i
 | TFT_AH067M_V02-00X.bin, TFT v1.1 | `1baea7a405eb125d53343c2e9faa66fe` |
 | AH067_V0207X.SFL, MAIN v1.4 | `009a0c32363f1ff162124d765b7f25e7` |
 | TFT_AH067M_V02-00X.bin, TFT v1.1 | `1baea7a405eb125d53343c2e9faa66fe` |
+| AH067_V0207X.SFL, MAIN v1.5 | `33236788ffa5791606526184f4ab812a` |
+| TFT_AH067M_V02-00X.bin, TFT v1.1 | `1baea7a405eb125d53343c2e9faa66fe` |
 
 MAIN and TFT belong together. Use both, from the same version.
 
@@ -61,6 +63,7 @@ MAIN and TFT belong together. Use both, from the same version.
 | v1.0 | `036A3AF8` |
 | v1.2 | `03695B1D` |
 | v1.4 | `03685781` |
+| v1.5 | `0366693D` |
 
 **If a program does not accept the file name:** reports say YFSW024 takes MAIN only as `AH067_V0207.SFL`. Make a copy of the patched file with that name **in a separate folder**, so you never mix it up with Yaesu's original.
 
